@@ -1,0 +1,1068 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saffron & Stone | Fine Dining & Contemporary Cuisine</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Cormorant Garamond for luxury headings & Plus Jakarta Sans / Inter for clean body -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['"Cormorant Garamond"', 'serif'],
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        charcoal: {
+                            950: '#0C0B0A',
+                            900: '#141311',
+                            800: '#1E1C19',
+                            700: '#2A2723',
+                        },
+                        gold: {
+                            400: '#E2B857',
+                            500: '#C89D3C',
+                            600: '#A67C23',
+                        },
+                        cream: {
+                            50: '#FAF8F5',
+                            100: '#F4EFE6',
+                            200: '#E6DEC8',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-charcoal-950 text-cream-100 font-sans antialiased selection:bg-gold-500 selection:text-charcoal-950 overflow-x-hidden">
+
+    <!-- ==========================================
+         NAVIGATION BAR
+    =========================================== -->
+    <header id="navbar" class="fixed top-0 left-0 right-0 z-40 transition-all duration-300 bg-charcoal-950/80 backdrop-blur-md border-b border-cream-200/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Brand Logo -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 rounded-full border border-gold-500/60 flex items-center justify-center bg-charcoal-900 group-hover:border-gold-400 transition-colors">
+                        <i data-lucide="flame" class="w-5 h-5 text-gold-400"></i>
+                    </div>
+                    <div>
+                        <span class="font-serif text-2xl font-bold tracking-wider text-cream-50 block leading-none">SAFFRON & STONE</span>
+                        <span class="text-[10px] uppercase tracking-[0.25em] text-gold-400 block mt-1">Contemporary Dining</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="#about" class="text-sm font-medium text-cream-200 hover:text-gold-400 transition-colors">Philosophy</a>
+                    <a href="#menu" class="text-sm font-medium text-cream-200 hover:text-gold-400 transition-colors">Menu</a>
+                    <a href="#gallery" class="text-sm font-medium text-cream-200 hover:text-gold-400 transition-colors">Ambiance</a>
+                    <a href="#reviews" class="text-sm font-medium text-cream-200 hover:text-gold-400 transition-colors">Reviews</a>
+                    <a href="#contact" class="text-sm font-medium text-cream-200 hover:text-gold-400 transition-colors">Visit</a>
+                </nav>
+
+                <!-- Action Buttons (Cart + Book Table) -->
+                <div class="flex items-center gap-3 sm:gap-4">
+                    <!-- Order Cart Trigger -->
+                    <button onclick="toggleCart()" aria-label="Open Takeout Cart" class="relative p-2.5 rounded-full bg-charcoal-800 hover:bg-charcoal-700 border border-cream-200/15 text-cream-100 transition-all">
+                        <i data-lucide="shopping-bag" class="w-5 h-5 text-gold-400"></i>
+                        <span id="cart-badge" class="hidden absolute -top-1 -right-1 w-5 h-5 rounded-full bg-gold-500 text-charcoal-950 text-xs font-bold flex items-center justify-center">0</span>
+                    </button>
+
+                    <!-- Book Table CTA -->
+                    <a href="#reservations" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-gold-500 hover:bg-gold-400 text-charcoal-950 font-semibold text-sm transition-all shadow-lg shadow-gold-500/10">
+                        <span>Book a Table</span>
+                    </a>
+
+                    <!-- Mobile Menu Toggle -->
+                    <button onclick="toggleMobileMenu()" aria-label="Toggle Menu" class="md:hidden p-2.5 rounded-lg text-cream-100 hover:bg-charcoal-800">
+                        <i data-lucide="menu" id="mobile-menu-icon" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-charcoal-900 border-b border-cream-200/10 px-4 pt-2 pb-6 space-y-3">
+            <a href="#about" onclick="toggleMobileMenu()" class="block py-2.5 px-3 rounded-lg text-cream-100 hover:bg-charcoal-800 hover:text-gold-400">Our Philosophy</a>
+            <a href="#menu" onclick="toggleMobileMenu()" class="block py-2.5 px-3 rounded-lg text-cream-100 hover:bg-charcoal-800 hover:text-gold-400">Seasonal Menu</a>
+            <a href="#gallery" onclick="toggleMobileMenu()" class="block py-2.5 px-3 rounded-lg text-cream-100 hover:bg-charcoal-800 hover:text-gold-400">Ambiance & Gallery</a>
+            <a href="#reviews" onclick="toggleMobileMenu()" class="block py-2.5 px-3 rounded-lg text-cream-100 hover:bg-charcoal-800 hover:text-gold-400">Guest Reviews</a>
+            <a href="#contact" onclick="toggleMobileMenu()" class="block py-2.5 px-3 rounded-lg text-cream-100 hover:bg-charcoal-800 hover:text-gold-400">Hours & Location</a>
+            <div class="pt-2">
+                <a href="#reservations" onclick="toggleMobileMenu()" class="block w-full text-center py-3 rounded-full bg-gold-500 text-charcoal-950 font-semibold">Reserve a Table</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==========================================
+         1. HERO SECTION
+    =========================================== -->
+    <section class="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden">
+        <!-- Background Image with Dark Gradient Overlay -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=1920&q=80" 
+                 onerror="this.src='https://placehold.co/1920x1080/141311/E2B857?text=Saffron+%26+Stone+Fine+Dining'"
+                 alt="Atmospheric fine dining table setting" 
+                 class="w-full h-full object-cover object-center scale-105 opacity-45">
+            <div class="absolute inset-0 bg-gradient-to-b from-charcoal-950/80 via-charcoal-950/60 to-charcoal-950"></div>
+        </div>
+
+        <!-- Hero Content -->
+        <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center py-16">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-charcoal-900/80 border border-gold-500/30 text-gold-400 text-xs uppercase tracking-[0.25em] mb-8">
+                <span class="w-1.5 h-1.5 rounded-full bg-gold-400 animate-pulse"></span>
+                <span>Michelin Guide Recommended 2026</span>
+            </div>
+            
+            <h1 class="font-serif text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-semibold text-cream-50 tracking-tight leading-[1.08] mb-6">
+                Where Ancient Spice Meets <span class="italic text-gold-400 font-normal">Modern Fire</span>
+            </h1>
+            
+            <p class="max-w-2xl mx-auto text-base sm:text-lg md:text-xl text-cream-200/80 font-light leading-relaxed mb-10">
+                An intimate celebration of open-hearth cooking, heirloom botanicals, and coastal harvests crafted with precision and soul.
+            </p>
+            
+            <!-- CTA Buttons -->
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#reservations" class="w-full sm:w-auto px-8 py-4 rounded-full bg-gold-500 hover:bg-gold-400 text-charcoal-950 font-semibold text-base transition-all transform hover:-translate-y-0.5 shadow-xl shadow-gold-500/20 flex items-center justify-center gap-2">
+                    <span>Book a Table</span>
+                    <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </a>
+                <a href="#menu" class="w-full sm:w-auto px-8 py-4 rounded-full bg-charcoal-900/80 hover:bg-charcoal-800 text-cream-50 border border-cream-200/20 hover:border-gold-400/50 font-medium text-base transition-all flex items-center justify-center gap-2">
+                    <span>Explore Menu</span>
+                </a>
+            </div>
+
+            <!-- Subtle Info Strip -->
+            <div class="mt-16 pt-8 border-t border-cream-200/10 grid grid-cols-1 sm:grid-cols-3 gap-6 text-sm text-cream-200/70">
+                <div class="flex items-center justify-center gap-2">
+                    <i data-lucide="map-pin" class="w-4 h-4 text-gold-400"></i>
+                    <span>420 Mercer Street, SoHo District</span>
+                </div>
+                <div class="flex items-center justify-center gap-2">
+                    <i data-lucide="clock" class="w-4 h-4 text-gold-400"></i>
+                    <span>Tue – Sun: 5:00 PM – 11:30 PM</span>
+                </div>
+                <div class="flex items-center justify-center gap-2">
+                    <i data-lucide="award" class="w-4 h-4 text-gold-400"></i>
+                    <span>Tasting & À La Carte Menus</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         2. ABOUT & CULINARY PHILOSOPHY
+    =========================================== -->
+    <section id="about" class="py-24 bg-charcoal-950 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+                
+                <!-- Left Image Collage -->
+                <div class="lg:col-span-6 relative">
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="space-y-4">
+                            <img src="https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?auto=format&fit=crop&w=800&q=80" 
+                                 onerror="this.src='https://placehold.co/600x750/1E1C19/E2B857?text=Chef+Plating'"
+                                 alt="Executive chef plating dish" 
+                                 class="w-full h-72 sm:h-80 object-cover rounded-2xl border border-cream-200/10">
+                            <div class="p-6 rounded-2xl bg-charcoal-900 border border-cream-200/10">
+                                <p class="font-serif text-3xl text-gold-400 font-semibold">100%</p>
+                                <p class="text-xs uppercase tracking-widest text-cream-200/70 mt-1">Wood-Fired Hearth & Artisanal Sourcing</p>
+                            </div>
+                        </div>
+                        <div class="pt-8 space-y-4">
+                            <div class="p-6 rounded-2xl bg-charcoal-900 border border-cream-200/10">
+                                <p class="font-serif text-3xl text-gold-400 font-semibold">14 Yrs</p>
+                                <p class="text-xs uppercase tracking-widest text-cream-200/70 mt-1">Culinary Heritage & Innovation</p>
+                            </div>
+                            <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=800&q=80" 
+                                 onerror="this.src='https://placehold.co/600x750/1E1C19/E2B857?text=Warm+Ambiance'"
+                                 alt="Warm stone dining interior" 
+                                 class="w-full h-72 sm:h-80 object-cover rounded-2xl border border-cream-200/10">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Story Content -->
+                <div class="lg:col-span-6 space-y-6">
+                    <span class="text-xs uppercase tracking-[0.25em] text-gold-400 font-semibold">Our Philosophy</span>
+                    <h2 class="font-serif text-4xl sm:text-5xl font-semibold text-cream-50 leading-tight">
+                        Elemental Ingredients, Elevated by Smoke & Saffron
+                    </h2>
+                    <p class="text-cream-200/80 leading-relaxed text-base sm:text-lg font-light">
+                        Founded by Executive Chef Julian Vance and Sommelier Elena Rostova, <strong class="text-cream-50 font-medium">Saffron & Stone</strong> bridges the primal warmth of live-fire cooking with delicate, aromatic botanicals sourced from heritage farms.
+                    </p>
+                    <p class="text-cream-200/70 leading-relaxed text-base font-light">
+                        Every evening, white oak and applewood embers perfume our open kitchen, transforming dry-aged meats, line-caught seafood, and heirloom roots into dishes that honor seasonality. Our dining room—sculpted from hand-chiseled limestone, warm walnut, and brushed brass—invites you to slow down and savor the moment.
+                    </p>
+
+                    <!-- Signature Pillars -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-4 border-t border-cream-200/10">
+                        <div class="flex items-start gap-3">
+                            <div class="p-2.5 rounded-xl bg-charcoal-900 border border-gold-500/30 text-gold-400 shrink-0">
+                                <i data-lucide="sprout" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-serif text-xl text-cream-50 font-semibold">Micro-Seasonal</h3>
+                                <p class="text-sm text-cream-200/60 mt-1">Menus evolve every six weeks with local biodynamic harvests.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="p-2.5 rounded-xl bg-charcoal-900 border border-gold-500/30 text-gold-400 shrink-0">
+                                <i data-lucide="wine" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-serif text-xl text-cream-50 font-semibold">Cellar Curation</h3>
+                                <p class="text-sm text-cream-200/60 mt-1">Over 350 low-intervention Old & New World vintages.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Chef Signature -->
+                    <div class="pt-4 flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-full overflow-hidden border border-gold-400/50">
+                            <img src="https://images.unsplash.com/photo-1583394293214-28ded15ee548?auto=format&fit=crop&w=200&q=80" 
+                                 onerror="this.src='https://placehold.co/100x100/1E1C19/E2B857?text=JV'"
+                                 alt="Chef Julian Vance" class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <p class="font-serif italic text-xl text-gold-400">Julian Vance</p>
+                            <p class="text-xs uppercase tracking-widest text-cream-200/60">Chef Patron & Founder</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         3. INTERACTIVE MENU & TAKEOUT ORDERING
+    =========================================== -->
+    <section id="menu" class="py-24 bg-charcoal-900 border-y border-cream-200/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Section Header -->
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-xs uppercase tracking-[0.25em] text-gold-400 font-semibold">Autumn / Winter Collection</span>
+                <h2 class="font-serif text-4xl sm:text-5xl font-semibold text-cream-50 mt-2 mb-4">Seasonal Tasting & Takeout Menu</h2>
+                <p class="text-cream-200/70 text-base font-light">
+                    Filter by course or dietary preference. Add selections to your takeout bag for curated curbside pickup.
+                </p>
+            </div>
+
+            <!-- Category Filter Pills & Dietary Legend -->
+            <div class="flex flex-col md:flex-row items-center justify-between gap-4 mb-10 pb-6 border-b border-cream-200/10">
+                <!-- Category Tabs -->
+                <div id="menu-filters" class="flex flex-wrap items-center justify-center gap-2">
+                    <button onclick="filterMenu('all')" data-category="all" class="filter-btn active px-5 py-2.5 rounded-full text-sm font-medium transition-all bg-gold-500 text-charcoal-950">All Courses</button>
+                    <button onclick="filterMenu('starters')" data-category="starters" class="filter-btn px-5 py-2.5 rounded-full text-sm font-medium transition-all bg-charcoal-800 text-cream-200 hover:bg-charcoal-700">Starters</button>
+                    <button onclick="filterMenu('mains')" data-category="mains" class="filter-btn px-5 py-2.5 rounded-full text-sm font-medium transition-all bg-charcoal-800 text-cream-200 hover:bg-charcoal-700">Mains</button>
+                    <button onclick="filterMenu('desserts')" data-category="desserts" class="filter-btn px-5 py-2.5 rounded-full text-sm font-medium transition-all bg-charcoal-800 text-cream-200 hover:bg-charcoal-700">Desserts</button>
+                    <button onclick="filterMenu('drinks')" data-category="drinks" class="filter-btn px-5 py-2.5 rounded-full text-sm font-medium transition-all bg-charcoal-800 text-cream-200 hover:bg-charcoal-700">Drinks</button>
+                </div>
+
+                <!-- Dietary Legend -->
+                <div class="flex items-center gap-4 text-xs text-cream-200/70">
+                    <span class="flex items-center gap-1.5"><span class="px-2 py-0.5 rounded bg-emerald-950 text-emerald-300 border border-emerald-700/50 font-semibold">Veg</span> Vegetarian</span>
+                    <span class="flex items-center gap-1.5"><span class="px-2 py-0.5 rounded bg-amber-950 text-amber-300 border border-amber-700/50 font-semibold">GF</span> Gluten-Free</span>
+                    <span class="flex items-center gap-1.5"><span class="px-2 py-0.5 rounded bg-rose-950 text-rose-300 border border-rose-700/50 font-semibold">Spicy</span> Spiced</span>
+                </div>
+            </div>
+
+            <!-- Menu Items Grid (Populated via JS) -->
+            <div id="menu-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Dynamic Cards Render Here -->
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ==========================================
+         4. TABLE RESERVATION SECTION
+    =========================================== -->
+    <section id="reservations" class="py-24 bg-charcoal-950 relative overflow-hidden">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="bg-charcoal-900 rounded-3xl border border-cream-200/10 overflow-hidden shadow-2xl grid grid-cols-1 lg:grid-cols-12">
+                
+                <!-- Left Info Panel -->
+                <div class="lg:col-span-5 p-8 sm:p-12 bg-gradient-to-br from-charcoal-800 to-charcoal-900 border-b lg:border-b-0 lg:border-r border-cream-200/10 flex flex-col justify-between">
+                    <div>
+                        <span class="text-xs uppercase tracking-[0.25em] text-gold-400 font-semibold">Reservations</span>
+                        <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-cream-50 mt-2 mb-4">Reserve Your Evening</h2>
+                        <p class="text-cream-200/75 text-sm leading-relaxed mb-8">
+                            We release tables 30 days in advance. For private dining room inquiries or parties larger than 8 guests, please contact our concierge directly.
+                        </p>
+
+                        <div class="space-y-5 text-sm">
+                            <div class="flex items-start gap-3.5">
+                                <i data-lucide="calendar-clock" class="w-5 h-5 text-gold-400 shrink-0 mt-0.5"></i>
+                                <div>
+                                    <p class="font-medium text-cream-50">Dinner Service</p>
+                                    <p class="text-cream-200/60">Tue – Thu: 5:30 PM – 10:30 PM</p>
+                                    <p class="text-cream-200/60">Fri – Sun: 5:00 PM – 11:30 PM</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-3.5">
+                                <i data-lucide="sparkles" class="w-5 h-5 text-gold-400 shrink-0 mt-0.5"></i>
+                                <div>
+                                    <p class="font-medium text-cream-50">Dress Code</p>
+                                    <p class="text-cream-200/60">Smart Casual to Formal Evening Attire</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-3.5">
+                                <i data-lucide="phone" class="w-5 h-5 text-gold-400 shrink-0 mt-0.5"></i>
+                                <div>
+                                    <p class="font-medium text-cream-50">Direct Concierge</p>
+                                    <p class="text-cream-200/60">+1 (212) 555-0194</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-10 pt-6 border-t border-cream-200/10">
+                        <p class="text-xs text-cream-200/50 italic">
+                            * A 15-minute grace period is held for all reservations. Dietary allergies are accommodated with pleasure.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Right Interactive Booking Form -->
+                <div class="lg:col-span-7 p-8 sm:p-12">
+                    <form id="reservation-form" onsubmit="handleReservation(event)" class="space-y-6">
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                            <!-- Date -->
+                            <div>
+                                <label for="res-date" class="block text-xs uppercase tracking-wider text-cream-200/70 mb-2">Date *</label>
+                                <input type="date" id="res-date" required 
+                                       class="w-full px-4 py-3 rounded-xl bg-charcoal-950 border border-cream-200/15 text-cream-100 text-sm focus:outline-none focus:border-gold-400 transition-colors">
+                            </div>
+                            <!-- Time -->
+                            <div>
+                                <label for="res-time" class="block text-xs uppercase tracking-wider text-cream-200/70 mb-2">Time *</label>
+                                <select id="res-time" required 
+                                        class="w-full px-4 py-3 rounded-xl bg-charcoal-950 border border-cream-200/15 text-cream-100 text-sm focus:outline-none focus:border-gold-400 transition-colors">
+                                    <option value="5:30 PM">5:30 PM</option>
+                                    <option value="6:15 PM">6:15 PM</option>
+                                    <option value="7:00 PM" selected>7:00 PM</option>
+                                    <option value="7:45 PM">7:45 PM</option>
+                                    <option value="8:30 PM">8:30 PM</option>
+                                    <option value="9:15 PM">9:15 PM</option>
+                                </select>
+                            </div>
+                            <!-- Guests -->
+                            <div>
+                                <label for="res-guests" class="block text-xs uppercase tracking-wider text-cream-200/70 mb-2">Guests *</label>
+                                <select id="res-guests" required 
+                                        class="w-full px-4 py-3 rounded-xl bg-charcoal-950 border border-cream-200/15 text-cream-100 text-sm focus:outline-none focus:border-gold-400 transition-colors">
+                                    <option value="1 Guest">1 Guest</option>
+                                    <option value="2 Guests" selected>2 Guests</option>
+                                    <option value="3 Guests">3 Guests</option>
+                                    <option value="4 Guests">4 Guests</option>
+                                    <option value="5 Guests">5 Guests</option>
+                                    <option value="6 Guests">6 Guests</option>
+                                    <option value="8 Guests (Private)">8 Guests (Private)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <!-- Full Name -->
+                            <div>
+                                <label for="res-name" class="block text-xs uppercase tracking-wider text-cream-200/70 mb-2">Full Name *</label>
+                                <input type="text" id="res-name" required placeholder="e.g. Clara Sterling" 
+                                       class="w-full px-4 py-3 rounded-xl bg-charcoal-950 border border-cream-200/15 text-cream-100 placeholder-cream-200/30 text-sm focus:outline-none focus:border-gold-400 transition-colors">
+                            </div>
+                            <!-- Contact Email or Phone -->
+                            <div>
+                                <label for="res-contact" class="block text-xs uppercase tracking-wider text-cream-200/70 mb-2">Email or Phone *</label>
+                                <input type="text" id="res-contact" required placeholder="clara@example.com" 
+                                       class="w-full px-4 py-3 rounded-xl bg-charcoal-950 border border-cream-200/15 text-cream-100 placeholder-cream-200/30 text-sm focus:outline-none focus:border-gold-400 transition-colors">
+                            </div>
+                        </div>
+
+                        <!-- Special Requests -->
+                        <div>
+                            <label for="res-notes" class="block text-xs uppercase tracking-wider text-cream-200/70 mb-2">Special Requests / Occasion</label>
+                            <textarea id="res-notes" rows="3" placeholder="Anniversary, window booth preference, shellfish allergy..." 
+                                      class="w-full px-4 py-3 rounded-xl bg-charcoal-950 border border-cream-200/15 text-cream-100 placeholder-cream-200/30 text-sm focus:outline-none focus:border-gold-400 transition-colors"></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full py-4 rounded-full bg-gold-500 hover:bg-gold-400 text-charcoal-950 font-semibold text-base transition-all shadow-lg shadow-gold-500/15">
+                            Confirm Table Reservation
+                        </button>
+                    </form>
+
+                    <!-- Instant Confirmation Card (Hidden until submitted) -->
+                    <div id="reservation-confirmation" class="hidden text-center py-6 space-y-5">
+                        <div class="w-16 h-16 rounded-full bg-emerald-950 border border-emerald-500/40 text-emerald-400 flex items-center justify-center mx-auto">
+                            <i data-lucide="check" class="w-8 h-8"></i>
+                        </div>
+                        <div>
+                            <span class="text-xs uppercase tracking-[0.25em] text-gold-400">Reservation Confirmed</span>
+                            <h3 class="font-serif text-3xl text-cream-50 mt-1">We Look Forward to Hosting You</h3>
+                            <p id="conf-ref" class="text-xs font-mono text-cream-200/60 mt-1">REF #SS-84920</p>
+                        </div>
+                        <div id="conf-details" class="p-5 rounded-2xl bg-charcoal-950 border border-cream-200/10 text-sm text-cream-200/90 space-y-1.5 max-w-md mx-auto">
+                            <!-- Populated dynamically -->
+                        </div>
+                        <button onclick="resetReservationForm()" class="px-6 py-2.5 rounded-full border border-cream-200/20 hover:border-gold-400 text-xs uppercase tracking-wider text-cream-200 hover:text-gold-400 transition-colors">
+                            Make Another Booking
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         5. GALLERY / AMBIANCE SHOWCASE
+    =========================================== -->
+    <section id="gallery" class="py-24 bg-charcoal-900 border-t border-cream-200/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+                <div>
+                    <span class="text-xs uppercase tracking-[0.25em] text-gold-400 font-semibold">Visual Journey</span>
+                    <h2 class="font-serif text-4xl sm:text-5xl font-semibold text-cream-50 mt-2">The Space & Craft</h2>
+                </div>
+                <p class="text-cream-200/70 text-sm max-w-md">
+                    Candlelit stone alcoves, custom stoneware ceramics, and dramatic open-flame plating.
+                </p>
+            </div>
+
+            <!-- Responsive Bento Gallery Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                <div class="lg:col-span-2 lg:row-span-2 group relative overflow-hidden rounded-2xl border border-cream-200/10 h-80 lg:h-auto">
+                    <img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?auto=format&fit=crop&w=1000&q=80" 
+                         onerror="this.src='https://placehold.co/800x800/1E1C19/E2B857?text=Main+Dining+Room'"
+                         alt="Main dining room interior" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-charcoal-950/90 via-transparent to-transparent flex items-end p-6">
+                        <div>
+                            <p class="font-serif text-2xl text-cream-50">The Limestone Hearth Room</p>
+                            <p class="text-xs text-gold-400 uppercase tracking-wider mt-1">Main Dining Sanctuary</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="group relative overflow-hidden rounded-2xl border border-cream-200/10 h-64">
+                    <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=700&q=80" 
+                         onerror="this.src='https://placehold.co/600x500/1E1C19/E2B857?text=Dry-Aged+Ribeye'"
+                         alt="Wood-fired ribeye steak" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-charcoal-950/80 via-transparent to-transparent flex items-end p-5">
+                        <p class="font-serif text-lg text-cream-50">Ember-Seared Wagyu</p>
+                    </div>
+                </div>
+
+                <div class="group relative overflow-hidden rounded-2xl border border-cream-200/10 h-64">
+                    <img src="https://images.unsplash.com/photo-1536935338788-846bb9981813?auto=format&fit=crop&w=700&q=80" 
+                         onerror="this.src='https://placehold.co/600x500/1E1C19/E2B857?text=Smoked+Saffron+Elixir'"
+                         alt="Signature smoked cocktail" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-charcoal-950/80 via-transparent to-transparent flex items-end p-5">
+                        <p class="font-serif text-lg text-cream-50">Botanical Mixology</p>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-2 group relative overflow-hidden rounded-2xl border border-cream-200/10 h-64">
+                    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80" 
+                         onerror="this.src='https://placehold.co/800x450/1E1C19/E2B857?text=Tasting+Course'"
+                         alt="Fine dining plated appetizer" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-charcoal-950/85 via-transparent to-transparent flex items-end p-6">
+                        <div>
+                            <p class="font-serif text-xl text-cream-50">Chef's Seven-Course Tasting</p>
+                            <p class="text-xs text-cream-200/70">Curated nightly with optional sommelier pairings</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         6. CUSTOMER TESTIMONIALS / REVIEWS
+    =========================================== -->
+    <section id="reviews" class="py-24 bg-charcoal-950">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-xs uppercase tracking-[0.25em] text-gold-400 font-semibold">Acclaim & Guest Notes</span>
+                <h2 class="font-serif text-4xl sm:text-5xl font-semibold text-cream-50 mt-2">Words From Our Table</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Review 1 -->
+                <div class="p-8 rounded-2xl bg-charcoal-900 border border-cream-200/10 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-1 text-gold-400 mb-4">
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        </div>
+                        <p class="font-serif italic text-xl text-cream-100 leading-relaxed mb-6">
+                            "The saffron-braised short rib melted effortlessly, and the subtle woodsmoke lingering in the room sets an unforgettable mood. Easily our favorite anniversary dinner in years."
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-cream-200/10 flex items-center justify-between">
+                        <div>
+                            <p class="font-medium text-sm text-cream-50">Marcus & Elena Vance-Kerr</p>
+                            <p class="text-xs text-cream-200/50">Verified Diner • Nov 2026</p>
+                        </div>
+                        <span class="text-xs text-gold-400 font-medium">5.0 ★</span>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="p-8 rounded-2xl bg-charcoal-900 border border-gold-500/30 flex flex-col justify-between shadow-xl shadow-gold-500/5">
+                    <div>
+                        <div class="flex items-center gap-1 text-gold-400 mb-4">
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        </div>
+                        <p class="font-serif italic text-xl text-cream-100 leading-relaxed mb-6">
+                            "A triumph of restraint and boldness. Chef Vance treats humble charred maitake mushrooms with the same reverence as Hokkaido scallops. Impeccable wine pairings."
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-cream-200/10 flex items-center justify-between">
+                        <div>
+                            <p class="font-medium text-sm text-cream-50">The Culinary Chronicle</p>
+                            <p class="text-xs text-cream-200/50">Critic's Pick • Autumn Issue</p>
+                        </div>
+                        <span class="text-xs text-gold-400 font-medium">Critic Pick</span>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="p-8 rounded-2xl bg-charcoal-900 border border-cream-200/10 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-1 text-gold-400 mb-4">
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        </div>
+                        <p class="font-serif italic text-xl text-cream-100 leading-relaxed mb-6">
+                            "Warm hospitality without a trace of pretension. Even their takeout packaging kept the charred octopus crisp and aromatic. The smoked cardamom old fashioned is a must."
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-cream-200/10 flex items-center justify-between">
+                        <div>
+                            <p class="font-medium text-sm text-cream-50">Priya Nair</p>
+                            <p class="text-xs text-cream-200/50">Local Guide • Oct 2026</p>
+                        </div>
+                        <span class="text-xs text-gold-400 font-medium">5.0 ★</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         7. FOOTER WITH MAP, HOURS & CONTACT
+    =========================================== -->
+    <footer id="contact" class="bg-charcoal-900 border-t border-cream-200/10 pt-20 pb-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-16 border-b border-cream-200/10">
+                
+                <!-- Brand & Socials -->
+                <div class="lg:col-span-4 space-y-5">
+                    <div class="flex items-center gap-3">
+                        <div class="w-9 h-9 rounded-full border border-gold-500/60 flex items-center justify-center bg-charcoal-950">
+                            <i data-lucide="flame" class="w-4 h-4 text-gold-400"></i>
+                        </div>
+                        <span class="font-serif text-2xl font-bold tracking-wider text-cream-50">SAFFRON & STONE</span>
+                    </div>
+                    <p class="text-sm text-cream-200/70 leading-relaxed">
+                        Contemporary wood-fired cuisine celebrating heritage spices, coastal harvests, and artisanal hospitality in the heart of SoHo.
+                    </p>
+                    <div class="flex items-center gap-3 pt-2">
+                        <a href="#contact" aria-label="Instagram" class="w-10 h-10 rounded-full bg-charcoal-800 hover:bg-gold-500 hover:text-charcoal-950 text-cream-200 flex items-center justify-center transition-colors">
+                            <i data-lucide="instagram" class="w-4 h-4"></i>
+                        </a>
+                        <a href="#contact" aria-label="Facebook" class="w-10 h-10 rounded-full bg-charcoal-800 hover:bg-gold-500 hover:text-charcoal-950 text-cream-200 flex items-center justify-center transition-colors">
+                            <i data-lucide="facebook" class="w-4 h-4"></i>
+                        </a>
+                        <a href="#contact" aria-label="Twitter" class="w-10 h-10 rounded-full bg-charcoal-800 hover:bg-gold-500 hover:text-charcoal-950 text-cream-200 flex items-center justify-center transition-colors">
+                            <i data-lucide="twitter" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Opening Hours -->
+                <div class="lg:col-span-3 space-y-4">
+                    <h4 class="font-serif text-xl text-cream-50 font-semibold">Opening Hours</h4>
+                    <ul class="space-y-2.5 text-sm text-cream-200/70">
+                        <li class="flex justify-between">
+                            <span>Monday</span>
+                            <span class="text-cream-200/40">Closed</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span>Tue – Thu</span>
+                            <span class="text-cream-100">5:30 PM – 10:30 PM</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span>Fri – Sat</span>
+                            <span class="text-cream-100">5:00 PM – 11:30 PM</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span>Sunday</span>
+                            <span class="text-cream-100">5:00 PM – 10:00 PM</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Location & Stylistic Map Card -->
+                <div class="lg:col-span-5 space-y-4">
+                    <h4 class="font-serif text-xl text-cream-50 font-semibold">Location & Contact</h4>
+                    <div class="p-4 rounded-2xl bg-charcoal-950 border border-cream-200/10 flex flex-col sm:flex-row gap-4 items-start sm:items-center justify-between">
+                        <div class="space-y-1.5 text-sm">
+                            <p class="text-cream-50 font-medium flex items-center gap-2">
+                                <i data-lucide="map-pin" class="w-4 h-4 text-gold-400"></i>
+                                420 Mercer Street, New York, NY 10013
+                            </p>
+                            <p class="text-cream-200/70 pl-6">Valet parking available at Crosby St entrance</p>
+                            <p class="text-gold-400 pl-6 pt-1">+1 (212) 555-0194 • hello@saffronandstone.com</p>
+                        </div>
+                        <a href="https://maps.google.com/?q=420+Mercer+Street+New+York" target="_blank" rel="noopener noreferrer" 
+                           class="px-4 py-2.5 rounded-xl bg-charcoal-800 hover:bg-charcoal-700 border border-gold-500/30 text-gold-400 text-xs font-semibold uppercase tracking-wider shrink-0 flex items-center gap-1.5 transition-colors">
+                            <span>Open Map</span>
+                            <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Copyright -->
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-cream-200/50 gap-4">
+                <p>&copy; 2026 Saffron & Stone Hospitality Group. All rights reserved.</p>
+                <div class="flex items-center gap-6">
+                    <a href="#contact" class="hover:text-cream-200">Privacy Policy</a>
+                    <a href="#contact" class="hover:text-cream-200">Terms of Service</a>
+                    <a href="#contact" class="hover:text-cream-200">Gift Cards</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==========================================
+         INTERACTIVE TAKEOUT ORDER DRAWER (MODAL)
+    =========================================== -->
+    <div id="cart-drawer" class="fixed inset-0 z-50 hidden">
+        <!-- Backdrop -->
+        <div onclick="toggleCart()" class="absolute inset-0 bg-black/75 backdrop-blur-sm transition-opacity"></div>
+        
+        <!-- Drawer Panel -->
+        <div class="absolute inset-y-0 right-0 max-w-md w-full bg-charcoal-900 border-l border-cream-200/15 shadow-2xl flex flex-col">
+            <!-- Drawer Header -->
+            <div class="p-6 border-b border-cream-200/10 flex items-center justify-between">
+                <div class="flex items-center gap-2.5">
+                    <i data-lucide="shopping-bag" class="w-5 h-5 text-gold-400"></i>
+                    <h3 class="font-serif text-2xl font-semibold text-cream-50">Your Takeout Order</h3>
+                </div>
+                <button onclick="toggleCart()" aria-label="Close Cart" class="p-2 rounded-full hover:bg-charcoal-800 text-cream-200">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+
+            <!-- Cart Items Container -->
+            <div id="cart-items-container" class="flex-1 overflow-y-auto p-6 space-y-4">
+                <!-- Populated by JS -->
+            </div>
+
+            <!-- Cart Footer / Checkout -->
+            <div id="cart-footer" class="p-6 bg-charcoal-950 border-t border-cream-200/10 space-y-4">
+                <div class="space-y-1.5 text-sm">
+                    <div class="flex justify-between text-cream-200/70">
+                        <span>Subtotal</span>
+                        <span id="cart-subtotal">$0.00</span>
+                    </div>
+                    <div class="flex justify-between text-cream-200/70">
+                        <span>Estimated Tax (8.875%)</span>
+                        <span id="cart-tax">$0.00</span>
+                    </div>
+                    <div class="flex justify-between text-base font-semibold text-cream-50 pt-2 border-t border-cream-200/10">
+                        <span>Total</span>
+                        <span id="cart-total" class="text-gold-400">$0.00</span>
+                    </div>
+                </div>
+
+                <button id="checkout-btn" onclick="placeTakeoutOrder()" class="w-full py-3.5 rounded-full bg-gold-500 hover:bg-gold-400 disabled:opacity-40 disabled:cursor-not-allowed text-charcoal-950 font-semibold text-sm transition-all">
+                    Place Curbside Pickup Order
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Toast Notification Banner (Replaces alert()) -->
+    <div id="toast-notification" class="fixed bottom-6 right-6 z-50 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none">
+        <div class="px-5 py-3.5 rounded-2xl bg-charcoal-800 border border-gold-500/40 shadow-2xl flex items-center gap-3 text-sm text-cream-50">
+            <i data-lucide="check-circle-2" class="w-5 h-5 text-gold-400 shrink-0"></i>
+            <span id="toast-message">Item added to order</span>
+        </div>
+    </div>
+
+    <!-- ==========================================
+         APPLICATION JAVASCRIPT
+    =========================================== -->
+    <script>
+        // 1. MENU DATA
+        const menuItems = [
+            {
+                id: 1,
+                name: "Charred Spanish Octopus",
+                category: "starters",
+                price: 24,
+                description: "Saffron-infused fingerling potatoes, smoked paprika aioli, pickled fennel, crispy capers.",
+                tags: ["GF", "Spicy"],
+                image: "https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=400&q=80"
+            },
+            {
+                id: 2,
+                name: "Heirloom Beet & Whipped Labneh",
+                category: "starters",
+                price: 19,
+                description: "Ember-roasted golden beets, pistachio dukkah, wildflower honey, charred sourdough crisps.",
+                tags: ["Veg"],
+                image: "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=400&q=80"
+            },
+            {
+                id: 3,
+                name: "Hokkaido Scallop Crudo",
+                category: "starters",
+                price: 26,
+                description: "Yuzu kosho aguachile, compressed Asian pear, finger lime pearls, cold-pressed herb oil.",
+                tags: ["GF", "Spicy"],
+                image: "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&w=400&q=80"
+            },
+            {
+                id: 4,
+                name: "Saffron-Braised Wagyu Short Rib",
+                category: "mains",
+                price: 48,
+                description: "12-hour slow-braised boneless rib, parsnip silk, roasted baby carrots, black garlic jus.",
+                tags: ["GF"],
+                image: "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=400&q=80"
+            },
+            {
+                id: 5,
+                name: "Wood-Roasted Black Cod",
+                category: "mains",
+                price: 44,
+                description: "Miso-tamarind glaze, charred bok choy, crispy forbidden rice cake, lemongrass dashi broth.",
+                tags: ["GF"],
+                image: "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=400&q=80"
+            },
+            {
+                id: 6,
+                name: "Hearth-Charred Maitake & Truffle Risotto",
+                category: "mains",
+                price: 36,
+                description: "Aged Acquerello carnaroli rice, wild hen-of-the-woods mushrooms, shaved black winter truffle, 36-month parmigiano.",
+                tags: ["Veg", "GF"],
+                image: "https://images.unsplash.com/photo-1476124369491-e7addf5db371?auto=format&fit=crop&w=400&q=80"
+            },
+            {
+                id: 7,
+                name: "Cardamom & Dark Chocolate Tart",
+                category: "desserts",
+                price: 16,
+                description: "72% Valrhona ganache, smoked sea salt caramel, toasted hazelnut praline, saffron crème fraîche.",
+                tags: ["Veg"],
+                image: "https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=400&q=80"
+            },
+            {
+                id: 8,
+                name: "Spiced Pear & Pistachio Pavlova",
+                category: "desserts",
+                price: 15,
+                description: "Crisp meringue cloud, poached saffron Anjou pears, rosewater chantilly, crushed Bronte pistachios.",
+                tags: ["Veg", "GF"],
+                image: "https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=400&q=80"
+            },
+            {
+                id: 9,
+                name: "Smoked Saffron Old Fashioned",
+                category: "drinks",
+                price: 20,
+                description: "Small-batch bourbon, Kashmiri saffron-infused demerara, aromatic bitters, charred orange peel.",
+                tags: ["GF"],
+                image: "https://images.unsplash.com/photo-1536935338788-846bb9981813?auto=format&fit=crop&w=400&q=80"
+            },
+            {
+                id: 10,
+                name: "Hibiscus & Ginger Botanical Spritz (Zero-Proof)",
+                category: "drinks",
+                price: 15,
+                description: "Cold-steeped crimson hibiscus, pressed Peruvian ginger, blood orange, sparkling mineral water.",
+                tags: ["Veg", "GF"],
+                image: "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=400&q=80"
+            }
+        ];
+
+        // 2. STATE
+        let cart = [];
+        let activeCategory = 'all';
+
+        // 3. INITIALIZE ON LOAD
+        document.addEventListener('DOMContentLoaded', () => {
+            lucide.createIcons();
+            renderMenu('all');
+            updateCartUI();
+            
+            // Set minimum date on reservation input to today
+            const dateInput = document.getElementById('res-date');
+            const today = new Date().toISOString().split('T')[0];
+            dateInput.min = today;
+            dateInput.value = today;
+        });
+
+        // 4. RENDER MENU CARDS
+        function renderMenu(category) {
+            activeCategory = category;
+            const grid = document.getElementById('menu-grid');
+            const filtered = category === 'all' 
+                ? menuItems 
+                : menuItems.filter(item => item.category === category);
+
+            grid.innerHTML = filtered.map(item => {
+                const tagBadges = item.tags.map(tag => {
+                    if (tag === 'Veg') return `<span class="px-2 py-0.5 rounded text-[11px] bg-emerald-950 text-emerald-300 border border-emerald-700/50 font-semibold">Veg</span>`;
+                    if (tag === 'GF') return `<span class="px-2 py-0.5 rounded text-[11px] bg-amber-950 text-amber-300 border border-amber-700/50 font-semibold">GF</span>`;
+                    if (tag === 'Spicy') return `<span class="px-2 py-0.5 rounded text-[11px] bg-rose-950 text-rose-300 border border-rose-700/50 font-semibold">Spicy</span>`;
+                    return '';
+                }).join('');
+
+                return `
+                    <div class="group p-4 sm:p-5 rounded-2xl bg-charcoal-950/90 border border-cream-200/10 hover:border-gold-500/40 transition-all flex flex-col sm:flex-row gap-4 justify-between">
+                        <div class="flex gap-4">
+                            <img src="${item.image}" 
+                                 onerror="this.src='https://placehold.co/160x160/1E1C19/E2B857?text=Dish'" 
+                                 alt="${item.name}" 
+                                 class="w-20 h-20 sm:w-24 sm:h-24 rounded-xl object-cover shrink-0 border border-cream-200/10">
+                            <div class="space-y-1.5">
+                                <div class="flex flex-wrap items-center gap-2">
+                                    <h3 class="font-serif text-xl sm:text-2xl font-semibold text-cream-50 group-hover:text-gold-400 transition-colors">${item.name}</h3>
+                                    <div class="flex items-center gap-1">${tagBadges}</div>
+                                </div>
+                                <p class="text-xs sm:text-sm text-cream-200/65 leading-relaxed">${item.description}</p>
+                            </div>
+                        </div>
+                        <div class="flex sm:flex-col items-center sm:items-end justify-between sm:justify-between shrink-0 pt-2 sm:pt-0 border-t sm:border-t-0 border-cream-200/10">
+                            <span class="font-serif text-2xl font-semibold text-gold-400">$${item.price.toFixed(2)}</span>
+                            <button onclick="addToCart(${item.id})" class="px-4 py-2 rounded-full bg-charcoal-800 hover:bg-gold-500 text-cream-100 hover:text-charcoal-950 border border-cream-200/15 hover:border-gold-500 text-xs font-semibold transition-all flex items-center gap-1.5">
+                                <i data-lucide="plus" class="w-3.5 h-3.5"></i>
+                                <span>Add to Order</span>
+                            </button>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+
+            lucide.createIcons();
+        }
+
+        // 5. FILTER MENU TABS
+        function filterMenu(category) {
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                if (btn.dataset.category === category) {
+                    btn.classList.remove('bg-charcoal-800', 'text-cream-200', 'hover:bg-charcoal-700');
+                    btn.classList.add('bg-gold-500', 'text-charcoal-950');
+                } else {
+                    btn.classList.remove('bg-gold-500', 'text-charcoal-950');
+                    btn.classList.add('bg-charcoal-800', 'text-cream-200', 'hover:bg-charcoal-700');
+                }
+            });
+            renderMenu(category);
+        }
+
+        // 6. CART / TAKEOUT LOGIC
+        function addToCart(itemId) {
+            const item = menuItems.find(m => m.id === itemId);
+            if (!item) return;
+
+            const existing = cart.find(c => c.id === itemId);
+            if (existing) {
+                existing.qty += 1;
+            } else {
+                cart.push({ ...item, qty: 1 });
+            }
+
+            updateCartUI();
+            showToast(`Added "${item.name}" to your order`);
+        }
+
+        function updateQuantity(itemId, delta) {
+            const idx = cart.findIndex(c => c.id === itemId);
+            if (idx === -1) return;
+
+            cart[idx].qty += delta;
+            if (cart[idx].qty <= 0) {
+                cart.splice(idx, 1);
+            }
+            updateCartUI();
+        }
+
+        function updateCartUI() {
+            const container = document.getElementById('cart-items-container');
+            const badge = document.getElementById('cart-badge');
+            const subtotalEl = document.getElementById('cart-subtotal');
+            const taxEl = document.getElementById('cart-tax');
+            const totalEl = document.getElementById('cart-total');
+            const checkoutBtn = document.getElementById('checkout-btn');
+
+            const totalItems = cart.reduce((sum, item) => sum + item.qty, 0);
+            if (totalItems > 0) {
+                badge.textContent = totalItems;
+                badge.classList.remove('hidden');
+            } else {
+                badge.classList.add('hidden');
+            }
+
+            if (cart.length === 0) {
+                container.innerHTML = `
+                    <div class="h-full flex flex-col items-center justify-center text-center py-12 space-y-3">
+                        <div class="w-14 h-14 rounded-full bg-charcoal-800 flex items-center justify-center text-cream-200/40">
+                            <i data-lucide="utensils" class="w-6 h-6"></i>
+                        </div>
+                        <p class="font-serif text-xl text-cream-100">Your order bag is empty</p>
+                        <p class="text-xs text-cream-200/60 max-w-xs">Explore our seasonal starters, wood-fired mains, and artisanal desserts to begin.</p>
+                    </div>
+                `;
+                subtotalEl.textContent = '$0.00';
+                taxEl.textContent = '$0.00';
+                totalEl.textContent = '$0.00';
+                checkoutBtn.disabled = true;
+            } else {
+                container.innerHTML = cart.map(item => `
+                    <div class="p-4 rounded-2xl bg-charcoal-950 border border-cream-200/10 flex items-center justify-between gap-3">
+                        <div>
+                            <h4 class="font-serif text-lg text-cream-50 font-semibold">${item.name}</h4>
+                            <p class="text-xs text-gold-400 font-medium">$${(item.price * item.qty).toFixed(2)}</p>
+                        </div>
+                        <div class="flex items-center gap-2 bg-charcoal-900 rounded-full p-1 border border-cream-200/10">
+                            <button onclick="updateQuantity(${item.id}, -1)" aria-label="Decrease quantity" class="w-7 h-7 rounded-full hover:bg-charcoal-800 flex items-center justify-center text-cream-200">
+                                <i data-lucide="minus" class="w-3.5 h-3.5"></i>
+                            </button>
+                            <span class="text-xs font-semibold w-5 text-center text-cream-50">${item.qty}</span>
+                            <button onclick="updateQuantity(${item.id}, 1)" aria-label="Increase quantity" class="w-7 h-7 rounded-full hover:bg-charcoal-800 flex items-center justify-center text-cream-200">
+                                <i data-lucide="plus" class="w-3.5 h-3.5"></i>
+                            </button>
+                        </div>
+                    </div>
+                `).join('');
+
+                const subtotal = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+                const tax = subtotal * 0.08875;
+                const total = subtotal + tax;
+
+                subtotalEl.textContent = `$${subtotal.toFixed(2)}`;
+                taxEl.textContent = `$${tax.toFixed(2)}`;
+                totalEl.textContent = `$${total.toFixed(2)}`;
+                checkoutBtn.disabled = false;
+            }
+
+            lucide.createIcons();
+        }
+
+        function toggleCart() {
+            const drawer = document.getElementById('cart-drawer');
+            drawer.classList.toggle('hidden');
+        }
+
+        function placeTakeoutOrder() {
+            if (cart.length === 0) return;
+            const container = document.getElementById('cart-items-container');
+            const orderCode = 'SS-' + Math.floor(1000 + Math.random() * 9000);
+            
+            cart = [];
+            updateCartUI();
+
+            container.innerHTML = `
+                <div class="h-full flex flex-col items-center justify-center text-center py-8 space-y-4">
+                    <div class="w-16 h-16 rounded-full bg-emerald-950 border border-emerald-500/40 text-emerald-400 flex items-center justify-center">
+                        <i data-lucide="check-circle" class="w-8 h-8"></i>
+                    </div>
+                    <span class="text-xs uppercase tracking-widest text-gold-400">Order #${orderCode} Sent to Kitchen</span>
+                    <h4 class="font-serif text-2xl text-cream-50">Prepared Fresh Over Embers</h4>
+                    <p class="text-xs text-cream-200/70 max-w-xs leading-relaxed">
+                        Your curbside takeout order will be ready in approximately <strong class="text-cream-50">25–30 minutes</strong> at 420 Mercer Street.
+                    </p>
+                </div>
+            `;
+            lucide.createIcons();
+        }
+
+        // 7. RESERVATION FORM SUBMISSION
+        function handleReservation(e) {
+            e.preventDefault();
+            
+            const date = document.getElementById('res-date').value;
+            const time = document.getElementById('res-time').value;
+            const guests = document.getElementById('res-guests').value;
+            const name = document.getElementById('res-name').value;
+            const contact = document.getElementById('res-contact').value;
+            const notes = document.getElementById('res-notes').value;
+
+            const refCode = 'SS-' + Math.floor(10000 + Math.random() * 90000);
+            document.getElementById('conf-ref').textContent = `CONFIRMATION #${refCode}`;
+            
+            document.getElementById('conf-details').innerHTML = `
+                <p><span class="text-cream-200/50">Guest:</span> <strong class="text-cream-50">${name}</strong></p>
+                <p><span class="text-cream-200/50">Party Size:</span> <strong class="text-gold-400">${guests}</strong></p>
+                <p><span class="text-cream-200/50">Date & Time:</span> <strong class="text-cream-50">${date} at ${time}</strong></p>
+                <p><span class="text-cream-200/50">Confirmation Sent To:</span> ${contact}</p>
+                ${notes ? `<p class="pt-1 text-xs italic text-cream-200/60">"${notes}"</p>` : ''}
+            `;
+
+            document.getElementById('reservation-form').classList.add('hidden');
+            document.getElementById('reservation-confirmation').classList.remove('hidden');
+            showToast('Table reservation confirmed!');
+        }
+
+        function resetReservationForm() {
+            document.getElementById('reservation-form').reset();
+            const today = new Date().toISOString().split('T')[0];
+            document.getElementById('res-date').value = today;
+            document.getElementById('reservation-confirmation').classList.add('hidden');
+            document.getElementById('reservation-form').classList.remove('hidden');
+        }
+
+        // 8. MOBILE MENU & TOAST UTILITIES
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        }
+
+        let toastTimeout;
+        function showToast(message) {
+            const toast = document.getElementById('toast-notification');
+            const msgEl = document.getElementById('toast-message');
+            msgEl.textContent = message;
+
+            toast.classList.remove('translate-y-24', 'opacity-0');
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.add('translate-y-24', 'opacity-0');
+            }, 3000);
+        }
+    </script>
+</body>
+</html>
