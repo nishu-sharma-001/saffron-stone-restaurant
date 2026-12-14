@@ -3,10 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Saffron & Stone | Fine Dining & Contemporary Cuisine</title>
+    <title>Saffron & Stone | Contemporary Dining & Hospitality</title>
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts: Cormorant Garamond for luxury headings & Plus Jakarta Sans / Inter for clean body -->
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -49,7 +49,7 @@
     <!-- ==========================================
          NAVIGATION BAR
     =========================================== -->
-    <header id="navbar" class="fixed top-0 left-0 right-0 z-40 transition-all duration-300 bg-charcoal-950/80 backdrop-blur-md border-b border-cream-200/10">
+    <header id="navbar" class="fixed top-0 left-0 right-0 z-40 transition-all duration-300 bg-charcoal-950/85 backdrop-blur-md border-b border-cream-200/10">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex items-center justify-between h-20">
                 <!-- Brand Logo -->
@@ -64,11 +64,12 @@
                 </a>
 
                 <!-- Desktop Navigation Links -->
-                <nav class="hidden md:flex items-center space-x-8">
+                <nav class="hidden md:flex items-center space-x-7">
                     <a href="#about" class="text-sm font-medium text-cream-200 hover:text-gold-400 transition-colors">Philosophy</a>
                     <a href="#menu" class="text-sm font-medium text-cream-200 hover:text-gold-400 transition-colors">Menu</a>
-                    <a href="#ux-decisions" class="text-sm font-medium text-cream-200 hover:text-gold-400 transition-colors">UX Decisions</a>
-                    <a href="#reservations" class="text-sm font-medium text-cream-200 hover:text-gold-400 transition-colors">Book a Table</a>
+                    <a href="#ux-guide" class="text-sm font-medium text-gold-400 hover:text-gold-300 transition-colors">UX Guide</a>
+                    <a href="#gallery" class="text-sm font-medium text-cream-200 hover:text-gold-400 transition-colors">Ambiance</a>
+                    <a href="#reviews" class="text-sm font-medium text-cream-200 hover:text-gold-400 transition-colors">Reviews</a>
                     <a href="#contact" class="text-sm font-medium text-cream-200 hover:text-gold-400 transition-colors">Visit</a>
                 </nav>
 
@@ -94,12 +95,13 @@
         </div>
 
         <!-- Mobile Navigation Dropdown -->
-        <div id="mobile-menu" class="hidden md:hidden bg-charcoal-900 border-b border-cream-200/10 px-4 pt-2 pb-6 space-y-3">
-            <a href="#about" onclick="toggleMobileMenu()" class="block py-2.5 px-3 rounded-lg text-cream-100 hover:bg-charcoal-800 hover:text-gold-400">Philosophy</a>
-            <a href="#menu" onclick="toggleMobileMenu()" class="block py-2.5 px-3 rounded-lg text-cream-100 hover:bg-charcoal-800 hover:text-gold-400">Menu</a>
-            <a href="#ux-decisions" onclick="toggleMobileMenu()" class="block py-2.5 px-3 rounded-lg text-cream-100 hover:bg-charcoal-800 hover:text-gold-400">UX Decisions</a>
-            <a href="#reservations" onclick="toggleMobileMenu()" class="block py-2.5 px-3 rounded-lg text-cream-100 hover:bg-charcoal-800 hover:text-gold-400">Book a Table</a>
-            <a href="#contact" onclick="toggleMobileMenu()" class="block py-2.5 px-3 rounded-lg text-cream-100 hover:bg-charcoal-800 hover:text-gold-400">Visit</a>
+        <div id="mobile-menu" class="hidden md:hidden bg-charcoal-900 border-b border-cream-200/10 px-4 pt-2 pb-6 space-y-2">
+            <a href="#about" onclick="toggleMobileMenu()" class="block py-2.5 px-3 rounded-lg text-cream-100 hover:bg-charcoal-800 hover:text-gold-400">Our Philosophy</a>
+            <a href="#menu" onclick="toggleMobileMenu()" class="block py-2.5 px-3 rounded-lg text-cream-100 hover:bg-charcoal-800 hover:text-gold-400">Seasonal Menu</a>
+            <a href="#ux-guide" onclick="toggleMobileMenu()" class="block py-2.5 px-3 rounded-lg text-gold-400 hover:bg-charcoal-800">What to Include vs. Avoid</a>
+            <a href="#gallery" onclick="toggleMobileMenu()" class="block py-2.5 px-3 rounded-lg text-cream-100 hover:bg-charcoal-800 hover:text-gold-400">Ambiance & Gallery</a>
+            <a href="#reviews" onclick="toggleMobileMenu()" class="block py-2.5 px-3 rounded-lg text-cream-100 hover:bg-charcoal-800 hover:text-gold-400">Guest Reviews</a>
+            <a href="#contact" onclick="toggleMobileMenu()" class="block py-2.5 px-3 rounded-lg text-cream-100 hover:bg-charcoal-800 hover:text-gold-400">Hours & Location</a>
             <div class="pt-2">
                 <a href="#reservations" onclick="toggleMobileMenu()" class="block w-full text-center py-3 rounded-full bg-gold-500 text-charcoal-950 font-semibold">Reserve a Table</a>
             </div>
@@ -123,7 +125,7 @@
         <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center py-16">
             <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-charcoal-900/80 border border-gold-500/30 text-gold-400 text-xs uppercase tracking-[0.25em] mb-8">
                 <span class="w-1.5 h-1.5 rounded-full bg-gold-400 animate-pulse"></span>
-                <span>Michelin Guide Recommended 2026</span>
+                <span>Open-Hearth Dining & Takeaway</span>
             </div>
             
             <h1 class="font-serif text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-semibold text-cream-50 tracking-tight leading-[1.08] mb-6">
@@ -131,33 +133,33 @@
             </h1>
             
             <p class="max-w-2xl mx-auto text-base sm:text-lg md:text-xl text-cream-200/80 font-light leading-relaxed mb-10">
-                An intimate celebration of open-hearth cooking, heirloom botanicals, and coastal harvests crafted with precision and soul.
+                An intimate celebration of open-hearth cooking, heirloom botanicals, and coastal harvests crafted with clarity, warmth, and zero friction.
             </p>
             
-            <!-- CTA Buttons -->
+            <!-- Primary CTA Buttons -->
             <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
                 <a href="#reservations" class="w-full sm:w-auto px-8 py-4 rounded-full bg-gold-500 hover:bg-gold-400 text-charcoal-950 font-semibold text-base transition-all transform hover:-translate-y-0.5 shadow-xl shadow-gold-500/20 flex items-center justify-center gap-2">
                     <span>Book a Table</span>
                     <i data-lucide="arrow-right" class="w-4 h-4"></i>
                 </a>
                 <a href="#menu" class="w-full sm:w-auto px-8 py-4 rounded-full bg-charcoal-900/80 hover:bg-charcoal-800 text-cream-50 border border-cream-200/20 hover:border-gold-400/50 font-medium text-base transition-all flex items-center justify-center gap-2">
-                    <span>Explore Menu</span>
+                    <span>Explore Menu & Prices</span>
                 </a>
             </div>
 
-            <!-- Subtle Info Strip -->
-            <div class="mt-16 pt-8 border-t border-cream-200/10 grid grid-cols-1 sm:grid-cols-3 gap-6 text-sm text-cream-200/70">
+            <!-- Essential Above-the-Fold Quick Facts -->
+            <div class="mt-16 pt-8 border-t border-cream-200/10 grid grid-cols-1 sm:grid-cols-3 gap-6 text-sm text-cream-200/75">
                 <div class="flex items-center justify-center gap-2">
                     <i data-lucide="map-pin" class="w-4 h-4 text-gold-400"></i>
-                    <span>420 Mercer Street, SoHo District</span>
+                    <span>Sector 18, Noida • Delhi NCR</span>
                 </div>
                 <div class="flex items-center justify-center gap-2">
                     <i data-lucide="clock" class="w-4 h-4 text-gold-400"></i>
-                    <span>Tue – Sun: 5:00 PM – 11:30 PM</span>
+                    <span>Tue – Sun: 12:30 PM – 11:30 PM</span>
                 </div>
                 <div class="flex items-center justify-center gap-2">
-                    <i data-lucide="award" class="w-4 h-4 text-gold-400"></i>
-                    <span>Tasting & À La Carte Menus</span>
+                    <i data-lucide="utensils-crossed" class="w-4 h-4 text-gold-400"></i>
+                    <span>Dine-In, Reservations & Curbside Pickup</span>
                 </div>
             </div>
         </div>
@@ -180,13 +182,13 @@
                                  class="w-full h-72 sm:h-80 object-cover rounded-2xl border border-cream-200/10">
                             <div class="p-6 rounded-2xl bg-charcoal-900 border border-cream-200/10">
                                 <p class="font-serif text-3xl text-gold-400 font-semibold">100%</p>
-                                <p class="text-xs uppercase tracking-widest text-cream-200/70 mt-1">Wood-Fired Hearth & Artisanal Sourcing</p>
+                                <p class="text-xs uppercase tracking-widest text-cream-200/70 mt-1">Transparent Pricing & Fresh Prep</p>
                             </div>
                         </div>
                         <div class="pt-8 space-y-4">
                             <div class="p-6 rounded-2xl bg-charcoal-900 border border-cream-200/10">
-                                <p class="font-serif text-3xl text-gold-400 font-semibold">14 Yrs</p>
-                                <p class="text-xs uppercase tracking-widest text-cream-200/70 mt-1">Culinary Heritage & Innovation</p>
+                                <p class="font-serif text-3xl text-gold-400 font-semibold">30 Min</p>
+                                <p class="text-xs uppercase tracking-widest text-cream-200/70 mt-1">Average Takeaway Prep Window</p>
                             </div>
                             <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=800&q=80" 
                                  onerror="this.src='https://placehold.co/600x750/1E1C19/E2B857?text=Warm+Ambiance'"
@@ -203,10 +205,10 @@
                         Elemental Ingredients, Elevated by Smoke & Saffron
                     </h2>
                     <p class="text-cream-200/80 leading-relaxed text-base sm:text-lg font-light">
-                        Founded by Executive Chef Julian Vance and Sommelier Elena Rostova, <strong class="text-cream-50 font-medium">Saffron & Stone</strong> bridges the primal warmth of live-fire cooking with delicate, aromatic botanicals sourced from heritage farms.
+                        <strong class="text-cream-50 font-medium">Saffron & Stone</strong> bridges the primal warmth of live-fire cooking with delicate, aromatic botanicals sourced from regional farms.
                     </p>
                     <p class="text-cream-200/70 leading-relaxed text-base font-light">
-                        Every evening, white oak and applewood embers perfume our open kitchen, transforming dry-aged meats, line-caught seafood, and heirloom roots into dishes that honor seasonality. Our dining room—sculpted from hand-chiseled limestone, warm walnut, and brushed brass—invites you to slow down and savor the moment.
+                        Every evening, white oak and fruitwood embers perfume our open kitchen, transforming slow-braised meats, coastal seafood, and heirloom roots into dishes that honor seasonality—presented with clear dietary labels and straightforward ordering.
                     </p>
 
                     <!-- Signature Pillars -->
@@ -216,31 +218,18 @@
                                 <i data-lucide="sprout" class="w-5 h-5"></i>
                             </div>
                             <div>
-                                <h3 class="font-serif text-xl text-cream-50 font-semibold">Micro-Seasonal</h3>
-                                <p class="text-sm text-cream-200/60 mt-1">Menus evolve every six weeks with local biodynamic harvests.</p>
+                                <h3 class="font-serif text-xl text-cream-50 font-semibold">Seasonal & Honest</h3>
+                                <p class="text-sm text-cream-200/60 mt-1">Clear ingredient notes, allergen tags, and upfront menu prices.</p>
                             </div>
                         </div>
                         <div class="flex items-start gap-3">
                             <div class="p-2.5 rounded-xl bg-charcoal-900 border border-gold-500/30 text-gold-400 shrink-0">
-                                <i data-lucide="wine" class="w-5 h-5"></i>
+                                <i data-lucide="clock-check" class="w-5 h-5"></i>
                             </div>
                             <div>
-                                <h3 class="font-serif text-xl text-cream-50 font-semibold">Cellar Curation</h3>
-                                <p class="text-sm text-cream-200/60 mt-1">Over 350 low-intervention Old & New World vintages.</p>
+                                <h3 class="font-serif text-xl text-cream-50 font-semibold">Effortless Hospitality</h3>
+                                <p class="text-sm text-cream-200/60 mt-1">Instant table slot booking and direct curbside pickup without clutter.</p>
                             </div>
-                        </div>
-                    </div>
-
-                    <!-- Chef Signature -->
-                    <div class="pt-4 flex items-center gap-4">
-                        <div class="w-12 h-12 rounded-full overflow-hidden border border-gold-400/50">
-                            <img src="https://images.unsplash.com/photo-1583394293214-28ded15ee548?auto=format&fit=crop&w=200&q=80" 
-                                 onerror="this.src='https://placehold.co/100x100/1E1C19/E2B857?text=JV'"
-                                 alt="Chef Julian Vance" class="w-full h-full object-cover">
-                        </div>
-                        <div>
-                            <p class="font-serif italic text-xl text-gold-400">Julian Vance</p>
-                            <p class="text-xs uppercase tracking-widest text-cream-200/60">Chef Patron & Founder</p>
                         </div>
                     </div>
                 </div>
@@ -257,10 +246,10 @@
             
             <!-- Section Header -->
             <div class="text-center max-w-3xl mx-auto mb-12">
-                <span class="text-xs uppercase tracking-[0.25em] text-gold-400 font-semibold">Autumn / Winter Collection</span>
-                <h2 class="font-serif text-4xl sm:text-5xl font-semibold text-cream-50 mt-2 mb-4">Seasonal Tasting & Takeout Menu</h2>
+                <span class="text-xs uppercase tracking-[0.25em] text-gold-400 font-semibold">Seasonal Collection</span>
+                <h2 class="font-serif text-4xl sm:text-5xl font-semibold text-cream-50 mt-2 mb-4">Dine-In & Takeout Menu</h2>
                 <p class="text-cream-200/70 text-base font-light">
-                    Filter by course or dietary preference. Add selections to your takeout bag for curated curbside pickup.
+                    Filter by course or dietary preference. Add selections to your takeout bag for quick pickup.
                 </p>
             </div>
 
@@ -292,7 +281,86 @@
     </section>
 
     <!-- ==========================================
-         4. TABLE RESERVATION SECTION
+         4. RESTAURANT UX FIELD NOTES (WHAT TO INCLUDE VS. NOT INCLUDE)
+    =========================================== -->
+    <section id="ux-guide" class="py-24 bg-charcoal-950 border-b border-cream-200/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-xs uppercase tracking-[0.25em] text-gold-400 font-semibold">Hospitality Research & UX Guidelines</span>
+                <h2 class="font-serif text-4xl sm:text-5xl font-semibold text-cream-50 mt-2 mb-4">What to Include vs. What NOT to Include</h2>
+                <p class="text-cream-200/70 text-base font-light">
+                    Designed from real-world dining insights—prioritizing fast guest decisions, mobile scannability, and trustworthy information over visual clutter.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <!-- What to Include Card -->
+                <div class="p-8 rounded-3xl bg-charcoal-900 border border-emerald-500/25 shadow-xl">
+                    <div class="flex items-center gap-3 mb-6 pb-4 border-b border-cream-200/10">
+                        <div class="w-10 h-10 rounded-full bg-emerald-950 border border-emerald-500/40 text-emerald-400 flex items-center justify-center shrink-0">
+                            <i data-lucide="check-circle-2" class="w-5 h-5"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-serif text-2xl font-semibold text-cream-50">What to Include</h3>
+                            <p class="text-xs text-emerald-400 uppercase tracking-wider">Essential Guest-First Elements</p>
+                        </div>
+                    </div>
+                    <ul class="space-y-4 text-sm text-cream-200/85">
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check" class="w-4 h-4 text-emerald-400 shrink-0 mt-1"></i>
+                            <span><strong class="text-cream-50">Above-the-Fold Essentials:</strong> Immediate access to Book a Table, Menu, opening hours, and exact location without scrolling through filler.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check" class="w-4 h-4 text-emerald-400 shrink-0 mt-1"></i>
+                            <span><strong class="text-cream-50">Scannable Menu with Prices & Dietary Tags:</strong> Clear course filters, transparent prices, and <span class="text-emerald-300">Veg</span> / <span class="text-amber-300">GF</span> / <span class="text-rose-300">Spicy</span> badges instead of hard-to-read PDF scans.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check" class="w-4 h-4 text-emerald-400 shrink-0 mt-1"></i>
+                            <span><strong class="text-cream-50">Frictionless Takeout & Table Booking:</strong> Live cart totals with tax breakdown and a single-step reservation form with instant confirmation.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check" class="w-4 h-4 text-emerald-400 shrink-0 mt-1"></i>
+                            <span><strong class="text-cream-50">Practical Visit Details:</strong> Direct click-to-map link, parking notes, phone contact, and verified diner reviews for social proof.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- What NOT to Include Card -->
+                <div class="p-8 rounded-3xl bg-charcoal-900 border border-rose-500/25 shadow-xl">
+                    <div class="flex items-center gap-3 mb-6 pb-4 border-b border-cream-200/10">
+                        <div class="w-10 h-10 rounded-full bg-rose-950 border border-rose-500/40 text-rose-400 flex items-center justify-center shrink-0">
+                            <i data-lucide="x-circle" class="w-5 h-5"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-serif text-2xl font-semibold text-cream-50">What NOT to Include</h3>
+                            <p class="text-xs text-rose-400 uppercase tracking-wider">Clutter & Conversion Killers Avoided</p>
+                        </div>
+                    </div>
+                    <ul class="space-y-4 text-sm text-cream-200/85">
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="x" class="w-4 h-4 text-rose-400 shrink-0 mt-1"></i>
+                            <span><strong class="text-cream-50">Intrusive Auto-Popups & Newsletter Modals:</strong> Blocking first-time visitors before they can check hours or dishes drives immediate bounce.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="x" class="w-4 h-4 text-rose-400 shrink-0 mt-1"></i>
+                            <span><strong class="text-cream-50">Auto-Playing Audio/Video & Heavy Sliders:</strong> Slows down mobile networks when guests are checking directions or menus on the go.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="x" class="w-4 h-4 text-rose-400 shrink-0 mt-1"></i>
+                            <span><strong class="text-cream-50">Fake Urgency Countdowns or Hidden Charges:</strong> Artificial "Only 1 table left!" banners and surprise checkout fees erode hospitality trust.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="x" class="w-4 h-4 text-rose-400 shrink-0 mt-1"></i>
+                            <span><strong class="text-cream-50">Forced Account Signups or PDF-Only Menus:</strong> Guests should never have to create a password or pinch-zoom a blurry image just to order food.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         5. TABLE RESERVATION SECTION
     =========================================== -->
     <section id="reservations" class="py-24 bg-charcoal-950 relative overflow-hidden">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
@@ -304,30 +372,30 @@
                         <span class="text-xs uppercase tracking-[0.25em] text-gold-400 font-semibold">Reservations</span>
                         <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-cream-50 mt-2 mb-4">Reserve Your Evening</h2>
                         <p class="text-cream-200/75 text-sm leading-relaxed mb-8">
-                            We release tables 30 days in advance. For private dining room inquiries or parties larger than 8 guests, please contact our concierge directly.
+                            Book your table online in seconds. For private dining inquiries or groups larger than 8 guests, reach our concierge desk directly.
                         </p>
 
                         <div class="space-y-5 text-sm">
                             <div class="flex items-start gap-3.5">
                                 <i data-lucide="calendar-clock" class="w-5 h-5 text-gold-400 shrink-0 mt-0.5"></i>
                                 <div>
-                                    <p class="font-medium text-cream-50">Dinner Service</p>
-                                    <p class="text-cream-200/60">Tue – Thu: 5:30 PM – 10:30 PM</p>
-                                    <p class="text-cream-200/60">Fri – Sun: 5:00 PM – 11:30 PM</p>
+                                    <p class="font-medium text-cream-50">Service Hours</p>
+                                    <p class="text-cream-200/60">Tue – Thu: 12:30 PM – 10:30 PM</p>
+                                    <p class="text-cream-200/60">Fri – Sun: 12:30 PM – 11:30 PM</p>
                                 </div>
                             </div>
                             <div class="flex items-start gap-3.5">
                                 <i data-lucide="sparkles" class="w-5 h-5 text-gold-400 shrink-0 mt-0.5"></i>
                                 <div>
                                     <p class="font-medium text-cream-50">Dress Code</p>
-                                    <p class="text-cream-200/60">Smart Casual to Formal Evening Attire</p>
+                                    <p class="text-cream-200/60">Smart Casual to Evening Attire</p>
                                 </div>
                             </div>
                             <div class="flex items-start gap-3.5">
                                 <i data-lucide="phone" class="w-5 h-5 text-gold-400 shrink-0 mt-0.5"></i>
                                 <div>
-                                    <p class="font-medium text-cream-50">Direct Concierge</p>
-                                    <p class="text-cream-200/60">+1 (212) 555-0194</p>
+                                    <p class="font-medium text-cream-50">Direct Desk</p>
+                                    <p class="text-cream-200/60">+91 120 455 0194</p>
                                 </div>
                             </div>
                         </div>
@@ -335,7 +403,7 @@
 
                     <div class="mt-10 pt-6 border-t border-cream-200/10">
                         <p class="text-xs text-cream-200/50 italic">
-                            * A 15-minute grace period is held for all reservations. Dietary allergies are accommodated with pleasure.
+                            * A 15-minute grace period is held for all reservations. Dietary allergies are accommodated with care.
                         </p>
                     </div>
                 </div>
@@ -355,12 +423,12 @@
                                 <label for="res-time" class="block text-xs uppercase tracking-wider text-cream-200/70 mb-2">Time *</label>
                                 <select id="res-time" required 
                                         class="w-full px-4 py-3 rounded-xl bg-charcoal-950 border border-cream-200/15 text-cream-100 text-sm focus:outline-none focus:border-gold-400 transition-colors">
-                                    <option value="5:30 PM">5:30 PM</option>
-                                    <option value="6:15 PM">6:15 PM</option>
-                                    <option value="7:00 PM" selected>7:00 PM</option>
-                                    <option value="7:45 PM">7:45 PM</option>
-                                    <option value="8:30 PM">8:30 PM</option>
-                                    <option value="9:15 PM">9:15 PM</option>
+                                    <option value="1:30 PM">1:30 PM (Lunch)</option>
+                                    <option value="6:30 PM">6:30 PM</option>
+                                    <option value="7:30 PM" selected>7:30 PM</option>
+                                    <option value="8:15 PM">8:15 PM</option>
+                                    <option value="9:00 PM">9:00 PM</option>
+                                    <option value="9:45 PM">9:45 PM</option>
                                 </select>
                             </div>
                             <!-- Guests -->
@@ -383,13 +451,13 @@
                             <!-- Full Name -->
                             <div>
                                 <label for="res-name" class="block text-xs uppercase tracking-wider text-cream-200/70 mb-2">Full Name *</label>
-                                <input type="text" id="res-name" required placeholder="e.g. Clara Sterling" 
+                                <input type="text" id="res-name" required placeholder="e.g. Aarav Mehta" 
                                        class="w-full px-4 py-3 rounded-xl bg-charcoal-950 border border-cream-200/15 text-cream-100 placeholder-cream-200/30 text-sm focus:outline-none focus:border-gold-400 transition-colors">
                             </div>
                             <!-- Contact Email or Phone -->
                             <div>
                                 <label for="res-contact" class="block text-xs uppercase tracking-wider text-cream-200/70 mb-2">Email or Phone *</label>
-                                <input type="text" id="res-contact" required placeholder="clara@example.com" 
+                                <input type="text" id="res-contact" required placeholder="aarav@example.com" 
                                        class="w-full px-4 py-3 rounded-xl bg-charcoal-950 border border-cream-200/15 text-cream-100 placeholder-cream-200/30 text-sm focus:outline-none focus:border-gold-400 transition-colors">
                             </div>
                         </div>
@@ -397,7 +465,7 @@
                         <!-- Special Requests -->
                         <div>
                             <label for="res-notes" class="block text-xs uppercase tracking-wider text-cream-200/70 mb-2">Special Requests / Occasion</label>
-                            <textarea id="res-notes" rows="3" placeholder="Anniversary, window booth preference, shellfish allergy..." 
+                            <textarea id="res-notes" rows="3" placeholder="Birthday celebration, corner booth, nut allergy..." 
                                       class="w-full px-4 py-3 rounded-xl bg-charcoal-950 border border-cream-200/15 text-cream-100 placeholder-cream-200/30 text-sm focus:outline-none focus:border-gold-400 transition-colors"></textarea>
                         </div>
 
@@ -430,120 +498,7 @@
     </section>
 
     <!-- ==========================================
-         WHAT TO INCLUDE VS. WHAT NOT TO INCLUDE
-    =========================================== -->
-    <section id="ux-decisions" class="py-24 bg-charcoal-900 border-y border-cream-200/10">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
-                <div>
-                    <span class="text-xs uppercase tracking-[0.25em] text-gold-400 font-semibold">Nearby Restaurant Field Notes</span>
-                    <h2 class="font-serif text-4xl sm:text-5xl font-semibold text-cream-50 mt-2">What to Include vs. What NOT to Include</h2>
-                </div>
-                <p class="text-cream-200/70 text-sm max-w-md">
-                    Practical UX decisions shaped by observing local dining rooms and takeaway habits across Delhi NCR &amp; Noida.
-                </p>
-            </div>
-
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
-                <!-- What to Include -->
-                <div class="p-8 rounded-3xl bg-charcoal-950 border border-emerald-500/25 space-y-6">
-                    <div class="flex items-center justify-between border-b border-cream-200/10 pb-4">
-                        <div class="flex items-center gap-3">
-                            <span class="w-10 h-10 rounded-xl bg-emerald-950 border border-emerald-500/40 text-emerald-400 flex items-center justify-center">
-                                <i data-lucide="check-circle-2" class="w-5 h-5"></i>
-                            </span>
-                            <div>
-                                <h3 class="font-serif text-2xl font-semibold text-cream-50">What to Include</h3>
-                                <p class="text-xs text-emerald-400/90 uppercase tracking-wider">High-Trust Guest Essentials</p>
-                            </div>
-                        </div>
-                        <span class="px-3 py-1 rounded-full text-xs bg-emerald-950 text-emerald-300 border border-emerald-700/40 font-medium">Included</span>
-                    </div>
-
-                    <ul class="space-y-4 text-sm text-cream-200/80">
-                        <li class="flex items-start gap-3">
-                            <i data-lucide="tag" class="w-4 h-4 text-gold-400 shrink-0 mt-1"></i>
-                            <div>
-                                <p class="font-medium text-cream-50">Transparent Prices &amp; Clear Categories</p>
-                                <p class="text-cream-200/65 text-xs mt-0.5">Guests check prices before deciding—all courses are grouped into Starters, Mains, Desserts, and Drinks with upfront pricing.</p>
-                            </div>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <i data-lucide="shield-check" class="w-4 h-4 text-gold-400 shrink-0 mt-1"></i>
-                            <div>
-                                <p class="font-medium text-cream-50">Visible Dietary &amp; Spice Tags (Veg, GF, Spicy)</p>
-                                <p class="text-cream-200/65 text-xs mt-0.5">Instant scannability so families and diners with dietary preferences don't have to guess or ask on every dish.</p>
-                            </div>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <i data-lucide="clock" class="w-4 h-4 text-gold-400 shrink-0 mt-1"></i>
-                            <div>
-                                <p class="font-medium text-cream-50">Peak Hours, Exact Address &amp; Landmark</p>
-                                <p class="text-cream-200/65 text-xs mt-0.5">Clearly states service hours, weekend rush windows, and clear location details so diners arrive on time without confusion.</p>
-                            </div>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <i data-lucide="calendar-check" class="w-4 h-4 text-gold-400 shrink-0 mt-1"></i>
-                            <div>
-                                <p class="font-medium text-cream-50">Fast Single-Screen Booking &amp; Live Takeout Bag</p>
-                                <p class="text-cream-200/65 text-xs mt-0.5">Date, time, party size, and contact details sit on one clean form, paired with an instant slide-out pickup bag.</p>
-                            </div>
-                        </li>
-                    </ul>
-                </div>
-
-                <!-- What NOT to Include -->
-                <div class="p-8 rounded-3xl bg-charcoal-950 border border-rose-500/25 space-y-6">
-                    <div class="flex items-center justify-between border-b border-cream-200/10 pb-4">
-                        <div class="flex items-center gap-3">
-                            <span class="w-10 h-10 rounded-xl bg-rose-950 border border-rose-500/40 text-rose-400 flex items-center justify-center">
-                                <i data-lucide="x-circle" class="w-5 h-5"></i>
-                            </span>
-                            <div>
-                                <h3 class="font-serif text-2xl font-semibold text-cream-50">What NOT to Include</h3>
-                                <p class="text-xs text-rose-400/90 uppercase tracking-wider">Avoided Friction &amp; Clutter</p>
-                            </div>
-                        </div>
-                        <span class="px-3 py-1 rounded-full text-xs bg-rose-950 text-rose-300 border border-rose-700/40 font-medium">Avoided</span>
-                    </div>
-
-                    <ul class="space-y-4 text-sm text-cream-200/80">
-                        <li class="flex items-start gap-3">
-                            <i data-lucide="ban" class="w-4 h-4 text-rose-400 shrink-0 mt-1"></i>
-                            <div>
-                                <p class="font-medium text-cream-50">No Intrusive Auto-Popups or Newsletter Traps</p>
-                                <p class="text-cream-200/65 text-xs mt-0.5">Blocking the menu with modal pop-ups on load frustrates mobile diners looking for quick timings or dishes.</p>
-                            </div>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <i data-lucide="timer-off" class="w-4 h-4 text-rose-400 shrink-0 mt-1"></i>
-                            <div>
-                                <p class="font-medium text-cream-50">No Fake Urgency Countdowns or "Market Price" Hiding</p>
-                                <p class="text-cream-200/65 text-xs mt-0.5">Artificial countdown timers erode trust in hospitality; clear upfront pricing builds immediate confidence.</p>
-                            </div>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <i data-lucide="layers" class="w-4 h-4 text-rose-400 shrink-0 mt-1"></i>
-                            <div>
-                                <p class="font-medium text-cream-50">No Heavy Multi-Step Forms or Forced Account Sign-Up</p>
-                                <p class="text-cream-200/65 text-xs mt-0.5">Requiring login walls or multi-page wizards just to reserve a table or check pickup totals causes drop-offs.</p>
-                            </div>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <i data-lucide="image-off" class="w-4 h-4 text-rose-400 shrink-0 mt-1"></i>
-                            <div>
-                                <p class="font-medium text-cream-50">No Broken Image Links or Cluttered Auto-Playing Media</p>
-                                <p class="text-cream-200/65 text-xs mt-0.5">Every image includes a reliable fallback handler and calm visual hierarchy so the page stays fast and readable.</p>
-                            </div>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ==========================================
-         5. GALLERY / AMBIANCE SHOWCASE
+         6. GALLERY / AMBIANCE SHOWCASE
     =========================================== -->
     <section id="gallery" class="py-24 bg-charcoal-900 border-t border-cream-200/10">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -553,7 +508,7 @@
                     <h2 class="font-serif text-4xl sm:text-5xl font-semibold text-cream-50 mt-2">The Space & Craft</h2>
                 </div>
                 <p class="text-cream-200/70 text-sm max-w-md">
-                    Candlelit stone alcoves, custom stoneware ceramics, and dramatic open-flame plating.
+                    Warm stone alcoves, handcrafted stoneware ceramics, and live-fire plating.
                 </p>
             </div>
 
@@ -573,17 +528,17 @@
 
                 <div class="group relative overflow-hidden rounded-2xl border border-cream-200/10 h-64">
                     <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=700&q=80" 
-                         onerror="this.src='https://placehold.co/600x500/1E1C19/E2B857?text=Dry-Aged+Ribeye'"
-                         alt="Wood-fired ribeye steak" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                         onerror="this.src='https://placehold.co/600x500/1E1C19/E2B857?text=Ember+Grilled+Mains'"
+                         alt="Wood-fired grill main course" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
                     <div class="absolute inset-0 bg-gradient-to-t from-charcoal-950/80 via-transparent to-transparent flex items-end p-5">
-                        <p class="font-serif text-lg text-cream-50">Ember-Seared Wagyu</p>
+                        <p class="font-serif text-lg text-cream-50">Ember-Seared Mains</p>
                     </div>
                 </div>
 
                 <div class="group relative overflow-hidden rounded-2xl border border-cream-200/10 h-64">
                     <img src="https://images.unsplash.com/photo-1536935338788-846bb9981813?auto=format&fit=crop&w=700&q=80" 
-                         onerror="this.src='https://placehold.co/600x500/1E1C19/E2B857?text=Smoked+Saffron+Elixir'"
-                         alt="Signature smoked cocktail" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                         onerror="this.src='https://placehold.co/600x500/1E1C19/E2B857?text=Botanical+Elixirs'"
+                         alt="Signature smoked beverage" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
                     <div class="absolute inset-0 bg-gradient-to-t from-charcoal-950/80 via-transparent to-transparent flex items-end p-5">
                         <p class="font-serif text-lg text-cream-50">Botanical Mixology</p>
                     </div>
@@ -595,8 +550,8 @@
                          alt="Fine dining plated appetizer" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
                     <div class="absolute inset-0 bg-gradient-to-t from-charcoal-950/85 via-transparent to-transparent flex items-end p-6">
                         <div>
-                            <p class="font-serif text-xl text-cream-50">Chef's Seven-Course Tasting</p>
-                            <p class="text-xs text-cream-200/70">Curated nightly with optional sommelier pairings</p>
+                            <p class="font-serif text-xl text-cream-50">Chef's Seasonal Tasting</p>
+                            <p class="text-xs text-cream-200/70">Curated nightly with optional zero-proof & cellar pairings</p>
                         </div>
                     </div>
                 </div>
@@ -605,12 +560,12 @@
     </section>
 
     <!-- ==========================================
-         6. CUSTOMER TESTIMONIALS / REVIEWS
+         7. CUSTOMER TESTIMONIALS / REVIEWS
     =========================================== -->
     <section id="reviews" class="py-24 bg-charcoal-950">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-2xl mx-auto mb-16">
-                <span class="text-xs uppercase tracking-[0.25em] text-gold-400 font-semibold">Acclaim & Guest Notes</span>
+                <span class="text-xs uppercase tracking-[0.25em] text-gold-400 font-semibold">Guest Notes</span>
                 <h2 class="font-serif text-4xl sm:text-5xl font-semibold text-cream-50 mt-2">Words From Our Table</h2>
             </div>
 
@@ -626,12 +581,12 @@
                             <i data-lucide="star" class="w-4 h-4 fill-current"></i>
                         </div>
                         <p class="font-serif italic text-xl text-cream-100 leading-relaxed mb-6">
-                            "The saffron-braised short rib melted effortlessly, and the subtle woodsmoke lingering in the room sets an unforgettable mood. Easily our favorite anniversary dinner in years."
+                            "The saffron-braised short rib melted effortlessly, and the subtle woodsmoke lingering in the room sets an unforgettable mood. Easily our favorite dinner spot."
                         </p>
                     </div>
                     <div class="pt-4 border-t border-cream-200/10 flex items-center justify-between">
                         <div>
-                            <p class="font-medium text-sm text-cream-50">Marcus & Elena Vance-Kerr</p>
+                            <p class="font-medium text-sm text-cream-50">Rohan & Ananya Kapoor</p>
                             <p class="text-xs text-cream-200/50">Verified Diner • Nov 2026</p>
                         </div>
                         <span class="text-xs text-gold-400 font-medium">5.0 ★</span>
@@ -649,13 +604,13 @@
                             <i data-lucide="star" class="w-4 h-4 fill-current"></i>
                         </div>
                         <p class="font-serif italic text-xl text-cream-100 leading-relaxed mb-6">
-                            "A triumph of restraint and boldness. Chef Vance treats humble charred maitake mushrooms with the same reverence as Hokkaido scallops. Impeccable wine pairings."
+                            "A triumph of restraint and boldness. The charred maitake truffle risotto gets the same reverence as coastal seafood. Impeccable hospitality."
                         </p>
                     </div>
                     <div class="pt-4 border-t border-cream-200/10 flex items-center justify-between">
                         <div>
-                            <p class="font-medium text-sm text-cream-50">The Culinary Chronicle</p>
-                            <p class="text-xs text-cream-200/50">Critic's Pick • Autumn Issue</p>
+                            <p class="font-medium text-sm text-cream-50">NCR Dining Guide</p>
+                            <p class="text-xs text-cream-200/50">Editor's Selection • 2026</p>
                         </div>
                         <span class="text-xs text-gold-400 font-medium">Critic Pick</span>
                     </div>
@@ -672,13 +627,13 @@
                             <i data-lucide="star" class="w-4 h-4 fill-current"></i>
                         </div>
                         <p class="font-serif italic text-xl text-cream-100 leading-relaxed mb-6">
-                            "Warm hospitality without a trace of pretension. Even their takeout packaging kept the charred octopus crisp and aromatic. The smoked cardamom old fashioned is a must."
+                            "Warm hospitality without a trace of pretension. Even their takeout packaging kept the starters crisp and aromatic, and booking took under 30 seconds."
                         </p>
                     </div>
                     <div class="pt-4 border-t border-cream-200/10 flex items-center justify-between">
                         <div>
                             <p class="font-medium text-sm text-cream-50">Priya Nair</p>
-                            <p class="text-xs text-cream-200/50">Local Guide • Oct 2026</p>
+                            <p class="text-xs text-cream-200/50">Local Guide • Dec 2026</p>
                         </div>
                         <span class="text-xs text-gold-400 font-medium">5.0 ★</span>
                     </div>
@@ -688,7 +643,7 @@
     </section>
 
     <!-- ==========================================
-         7. FOOTER WITH MAP, HOURS & CONTACT
+         8. FOOTER WITH MAP, HOURS & PORTFOLIO CREDIT
     =========================================== -->
     <footer id="contact" class="bg-charcoal-900 border-t border-cream-200/10 pt-20 pb-12">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -703,7 +658,7 @@
                         <span class="font-serif text-2xl font-bold tracking-wider text-cream-50">SAFFRON & STONE</span>
                     </div>
                     <p class="text-sm text-cream-200/70 leading-relaxed">
-                        Contemporary wood-fired cuisine celebrating heritage spices, coastal harvests, and artisanal hospitality in the heart of SoHo.
+                        Contemporary wood-fired cuisine celebrating heritage spices, coastal harvests, and clear, guest-first digital hospitality.
                     </p>
                     <div class="flex items-center gap-3 pt-2">
                         <a href="#contact" aria-label="Instagram" class="w-10 h-10 rounded-full bg-charcoal-800 hover:bg-gold-500 hover:text-charcoal-950 text-cream-200 flex items-center justify-center transition-colors">
@@ -728,32 +683,32 @@
                         </li>
                         <li class="flex justify-between">
                             <span>Tue – Thu</span>
-                            <span class="text-cream-100">5:30 PM – 10:30 PM</span>
+                            <span class="text-cream-100">12:30 PM – 10:30 PM</span>
                         </li>
                         <li class="flex justify-between">
                             <span>Fri – Sat</span>
-                            <span class="text-cream-100">5:00 PM – 11:30 PM</span>
+                            <span class="text-cream-100">12:30 PM – 11:30 PM</span>
                         </li>
                         <li class="flex justify-between">
                             <span>Sunday</span>
-                            <span class="text-cream-100">5:00 PM – 10:00 PM</span>
+                            <span class="text-cream-100">12:30 PM – 10:00 PM</span>
                         </li>
                     </ul>
                 </div>
 
-                <!-- Location & Stylistic Map Card -->
+                <!-- Location & Map Card -->
                 <div class="lg:col-span-5 space-y-4">
-                    <h4 class="font-serif text-xl text-cream-50 font-semibold">Location &amp; Contact</h4>
+                    <h4 class="font-serif text-xl text-cream-50 font-semibold">Location & Contact</h4>
                     <div class="p-4 rounded-2xl bg-charcoal-950 border border-cream-200/10 flex flex-col sm:flex-row gap-4 items-start sm:items-center justify-between">
                         <div class="space-y-1.5 text-sm">
                             <p class="text-cream-50 font-medium flex items-center gap-2">
                                 <i data-lucide="map-pin" class="w-4 h-4 text-gold-400"></i>
-                                Sector 16 &amp; Sector 65 Corridor, Delhi NCR / Noida
+                                Plot 14, Sector 18, Noida, Delhi NCR
                             </p>
-                            <p class="text-cream-200/70 pl-6">Easy metro access &amp; designated evening drop-off point</p>
-                            <p class="text-gold-400 pl-6 pt-1">+91 11 4555 0194 • hello@saffronandstone.in</p>
+                            <p class="text-cream-200/70 pl-6">2 mins from Sector 18 Metro • Valet available</p>
+                            <p class="text-gold-400 pl-6 pt-1">+91 120 455 0194 • hello@saffronandstone.in</p>
                         </div>
-                        <a href="https://maps.google.com/?q=Sector+16+Noida+Uttar+Pradesh" target="_blank" rel="noopener noreferrer" 
+                        <a href="https://maps.google.com/?q=Sector+18+Noida" target="_blank" rel="noopener noreferrer" 
                            class="px-4 py-2.5 rounded-xl bg-charcoal-800 hover:bg-charcoal-700 border border-gold-500/30 text-gold-400 text-xs font-semibold uppercase tracking-wider shrink-0 flex items-center gap-1.5 transition-colors">
                             <span>Open Map</span>
                             <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
@@ -763,18 +718,13 @@
 
             </div>
 
-            <!-- Copyright & Portfolio Credit -->
-            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-cream-200/50 gap-4">
-                <p>
-                    &copy; 2026 Saffron &amp; Stone Hospitality Concept. Built by
-                    <a href="https://github.com/nishu-sharma-001" target="_blank" rel="noopener noreferrer" class="text-gold-400 hover:underline">Nistha Sharma</a>
-                    (<a href="https://github.com/nishu-sharma-001" target="_blank" rel="noopener noreferrer" class="hover:text-cream-200">GitHub</a> •
-                    <a href="https://www.linkedin.com/in/nistha-sharma-245085357" target="_blank" rel="noopener noreferrer" class="hover:text-cream-200">LinkedIn</a>).
-                </p>
+            <!-- Copyright & Developer Credit -->
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-cream-200/60 gap-4">
+                <p>&copy; 2026 Saffron & Stone Hospitality. Designed & built by <strong class="text-cream-100 font-medium">Nistha Sharma</strong>.</p>
                 <div class="flex items-center gap-6">
-                    <a href="#ux-decisions" class="hover:text-cream-200">UX Notes</a>
-                    <a href="#menu" class="hover:text-cream-200">Menu</a>
-                    <a href="#reservations" class="hover:text-cream-200">Reservations</a>
+                    <a href="https://github.com/nishu-sharma-001" target="_blank" rel="noopener noreferrer" class="hover:text-gold-400 transition-colors">GitHub</a>
+                    <a href="https://www.linkedin.com/in/nistha-sharma-245085357" target="_blank" rel="noopener noreferrer" class="hover:text-gold-400 transition-colors">LinkedIn</a>
+                    <a href="#ux-guide" class="hover:text-gold-400 transition-colors">UX Guidelines</a>
                 </div>
             </div>
         </div>
@@ -810,15 +760,15 @@
                 <div class="space-y-1.5 text-sm">
                     <div class="flex justify-between text-cream-200/70">
                         <span>Subtotal</span>
-                        <span id="cart-subtotal">$0.00</span>
+                        <span id="cart-subtotal">₹0</span>
                     </div>
                     <div class="flex justify-between text-cream-200/70">
-                        <span>Estimated Tax (8.875%)</span>
-                        <span id="cart-tax">$0.00</span>
+                        <span>GST (5%)</span>
+                        <span id="cart-tax">₹0</span>
                     </div>
                     <div class="flex justify-between text-base font-semibold text-cream-50 pt-2 border-t border-cream-200/10">
                         <span>Total</span>
-                        <span id="cart-total" class="text-gold-400">$0.00</span>
+                        <span id="cart-total" class="text-gold-400">₹0</span>
                     </div>
                 </div>
 
@@ -829,7 +779,7 @@
         </div>
     </div>
 
-    <!-- Custom Toast Notification Banner (Replaces alert()) -->
+    <!-- Custom Toast Notification Banner -->
     <div id="toast-notification" class="fixed bottom-6 right-6 z-50 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none">
         <div class="px-5 py-3.5 rounded-2xl bg-charcoal-800 border border-gold-500/40 shadow-2xl flex items-center gap-3 text-sm text-cream-50">
             <i data-lucide="check-circle-2" class="w-5 h-5 text-gold-400 shrink-0"></i>
@@ -847,8 +797,8 @@
                 id: 1,
                 name: "Charred Spanish Octopus",
                 category: "starters",
-                price: 24,
-                description: "Saffron-infused fingerling potatoes, smoked paprika aioli, pickled fennel, crispy capers.",
+                price: 680,
+                description: "Saffron-infused baby potatoes, smoked paprika aioli, pickled fennel, crispy capers.",
                 tags: ["GF", "Spicy"],
                 image: "https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=400&q=80"
             },
@@ -856,7 +806,7 @@
                 id: 2,
                 name: "Heirloom Beet & Whipped Labneh",
                 category: "starters",
-                price: 19,
+                price: 520,
                 description: "Ember-roasted golden beets, pistachio dukkah, wildflower honey, charred sourdough crisps.",
                 tags: ["Veg"],
                 image: "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=400&q=80"
@@ -865,26 +815,26 @@
                 id: 3,
                 name: "Hokkaido Scallop Crudo",
                 category: "starters",
-                price: 26,
+                price: 740,
                 description: "Yuzu kosho aguachile, compressed Asian pear, finger lime pearls, cold-pressed herb oil.",
                 tags: ["GF", "Spicy"],
                 image: "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&w=400&q=80"
             },
             {
                 id: 4,
-                name: "Saffron-Braised Wagyu Short Rib",
+                name: "Saffron-Braised Tenderloin",
                 category: "mains",
-                price: 48,
-                description: "12-hour slow-braised boneless rib, parsnip silk, roasted baby carrots, black garlic jus.",
+                price: 1290,
+                description: "Slow-braised hearth cut, parsnip silk, roasted baby carrots, black garlic reduction.",
                 tags: ["GF"],
                 image: "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=400&q=80"
             },
             {
                 id: 5,
-                name: "Wood-Roasted Black Cod",
+                name: "Wood-Roasted Coastal Sea Bass",
                 category: "mains",
-                price: 44,
-                description: "Miso-tamarind glaze, charred bok choy, crispy forbidden rice cake, lemongrass dashi broth.",
+                price: 1150,
+                description: "Miso-tamarind glaze, charred bok choy, crispy black rice cake, lemongrass broth.",
                 tags: ["GF"],
                 image: "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=400&q=80"
             },
@@ -892,8 +842,8 @@
                 id: 6,
                 name: "Hearth-Charred Maitake & Truffle Risotto",
                 category: "mains",
-                price: 36,
-                description: "Aged Acquerello carnaroli rice, wild hen-of-the-woods mushrooms, shaved black winter truffle, 36-month parmigiano.",
+                price: 920,
+                description: "Aged carnaroli rice, wild forest mushrooms, shaved black truffle, aged parmesan.",
                 tags: ["Veg", "GF"],
                 image: "https://images.unsplash.com/photo-1476124369491-e7addf5db371?auto=format&fit=crop&w=400&q=80"
             },
@@ -901,8 +851,8 @@
                 id: 7,
                 name: "Cardamom & Dark Chocolate Tart",
                 category: "desserts",
-                price: 16,
-                description: "72% Valrhona ganache, smoked sea salt caramel, toasted hazelnut praline, saffron crème fraîche.",
+                price: 440,
+                description: "72% single-origin ganache, smoked sea salt caramel, toasted hazelnut praline, saffron cream.",
                 tags: ["Veg"],
                 image: "https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=400&q=80"
             },
@@ -910,8 +860,8 @@
                 id: 8,
                 name: "Spiced Pear & Pistachio Pavlova",
                 category: "desserts",
-                price: 15,
-                description: "Crisp meringue cloud, poached saffron Anjou pears, rosewater chantilly, crushed Bronte pistachios.",
+                price: 410,
+                description: "Crisp meringue cloud, saffron-poached pears, rosewater chantilly, crushed pistachios.",
                 tags: ["Veg", "GF"],
                 image: "https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=400&q=80"
             },
@@ -919,8 +869,8 @@
                 id: 9,
                 name: "Smoked Saffron Old Fashioned",
                 category: "drinks",
-                price: 20,
-                description: "Small-batch bourbon, Kashmiri saffron-infused demerara, aromatic bitters, charred orange peel.",
+                price: 580,
+                description: "Small-batch reserve, Kashmiri saffron demerara, aromatic bitters, charred orange peel.",
                 tags: ["GF"],
                 image: "https://images.unsplash.com/photo-1536935338788-846bb9981813?auto=format&fit=crop&w=400&q=80"
             },
@@ -928,8 +878,8 @@
                 id: 10,
                 name: "Hibiscus & Ginger Botanical Spritz (Zero-Proof)",
                 category: "drinks",
-                price: 15,
-                description: "Cold-steeped crimson hibiscus, pressed Peruvian ginger, blood orange, sparkling mineral water.",
+                price: 360,
+                description: "Cold-steeped crimson hibiscus, fresh ginger press, blood orange, sparkling mineral water.",
                 tags: ["Veg", "GF"],
                 image: "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=400&q=80"
             }
@@ -984,7 +934,7 @@
                             </div>
                         </div>
                         <div class="flex sm:flex-col items-center sm:items-end justify-between sm:justify-between shrink-0 pt-2 sm:pt-0 border-t sm:border-t-0 border-cream-200/10">
-                            <span class="font-serif text-2xl font-semibold text-gold-400">$${item.price.toFixed(2)}</span>
+                            <span class="font-serif text-2xl font-semibold text-gold-400">₹${item.price}</span>
                             <button onclick="addToCart(${item.id})" class="px-4 py-2 rounded-full bg-charcoal-800 hover:bg-gold-500 text-cream-100 hover:text-charcoal-950 border border-cream-200/15 hover:border-gold-500 text-xs font-semibold transition-all flex items-center gap-1.5">
                                 <i data-lucide="plus" class="w-3.5 h-3.5"></i>
                                 <span>Add to Order</span>
@@ -1064,16 +1014,16 @@
                         <p class="text-xs text-cream-200/60 max-w-xs">Explore our seasonal starters, wood-fired mains, and artisanal desserts to begin.</p>
                     </div>
                 `;
-                subtotalEl.textContent = '$0.00';
-                taxEl.textContent = '$0.00';
-                totalEl.textContent = '$0.00';
+                subtotalEl.textContent = '₹0';
+                taxEl.textContent = '₹0';
+                totalEl.textContent = '₹0';
                 checkoutBtn.disabled = true;
             } else {
                 container.innerHTML = cart.map(item => `
                     <div class="p-4 rounded-2xl bg-charcoal-950 border border-cream-200/10 flex items-center justify-between gap-3">
                         <div>
                             <h4 class="font-serif text-lg text-cream-50 font-semibold">${item.name}</h4>
-                            <p class="text-xs text-gold-400 font-medium">$${(item.price * item.qty).toFixed(2)}</p>
+                            <p class="text-xs text-gold-400 font-medium">₹${(item.price * item.qty).toLocaleString('en-IN')}</p>
                         </div>
                         <div class="flex items-center gap-2 bg-charcoal-900 rounded-full p-1 border border-cream-200/10">
                             <button onclick="updateQuantity(${item.id}, -1)" aria-label="Decrease quantity" class="w-7 h-7 rounded-full hover:bg-charcoal-800 flex items-center justify-center text-cream-200">
@@ -1088,12 +1038,12 @@
                 `).join('');
 
                 const subtotal = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
-                const tax = subtotal * 0.08875;
+                const tax = Math.round(subtotal * 0.05);
                 const total = subtotal + tax;
 
-                subtotalEl.textContent = `$${subtotal.toFixed(2)}`;
-                taxEl.textContent = `$${tax.toFixed(2)}`;
-                totalEl.textContent = `$${total.toFixed(2)}`;
+                subtotalEl.textContent = `₹${subtotal.toLocaleString('en-IN')}`;
+                taxEl.textContent = `₹${tax.toLocaleString('en-IN')}`;
+                totalEl.textContent = `₹${total.toLocaleString('en-IN')}`;
                 checkoutBtn.disabled = false;
             }
 
@@ -1121,7 +1071,7 @@
                     <span class="text-xs uppercase tracking-widest text-gold-400">Order #${orderCode} Sent to Kitchen</span>
                     <h4 class="font-serif text-2xl text-cream-50">Prepared Fresh Over Embers</h4>
                     <p class="text-xs text-cream-200/70 max-w-xs leading-relaxed">
-                        Your curbside takeout order will be ready in approximately <strong class="text-cream-50">25–30 minutes</strong> at 420 Mercer Street.
+                        Your curbside takeout order will be ready in approximately <strong class="text-cream-50">25–30 minutes</strong> at Plot 14, Sector 18, Noida.
                     </p>
                 </div>
             `;
