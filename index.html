@@ -75,15 +75,18 @@
 
                 <!-- Action Buttons (Cart + Book Table) -->
                 <div class="flex items-center gap-3 sm:gap-4">
+                    <!-- Order Cart Trigger -->
                     <button onclick="toggleCart()" aria-label="Open Takeout Cart" class="relative p-2.5 rounded-full bg-charcoal-800 hover:bg-charcoal-700 border border-cream-200/15 text-cream-100 transition-all">
                         <i data-lucide="shopping-bag" class="w-5 h-5 text-gold-400"></i>
                         <span id="cart-badge" class="hidden absolute -top-1 -right-1 w-5 h-5 rounded-full bg-gold-500 text-charcoal-950 text-xs font-bold flex items-center justify-center">0</span>
                     </button>
 
+                    <!-- Book Table CTA -->
                     <a href="#reservations" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-gold-500 hover:bg-gold-400 text-charcoal-950 font-semibold text-sm transition-all shadow-lg shadow-gold-500/10">
                         <span>Book a Table</span>
                     </a>
 
+                    <!-- Mobile Menu Toggle -->
                     <button onclick="toggleMobileMenu()" aria-label="Toggle Menu" class="md:hidden p-2.5 rounded-lg text-cream-100 hover:bg-charcoal-800">
                         <i data-lucide="menu" id="mobile-menu-icon" class="w-6 h-6"></i>
                     </button>
@@ -136,4 +139,110 @@
                     <span>Book a Table</span>
                     <i data-lucide="arrow-right" class="w-4 h-4"></i>
                 </a>
-                <a href="#menu" class="w-full sm:w-auto px-8 py-4 rounded-full bg-charcoal-900/80 hover:bg-charcoal-800 text-cream-50 border border-cream-2
+                <a href="#menu" class="w-full sm:w-auto px-8 py-4 rounded-full bg-charcoal-900/80 hover:bg-charcoal-800 text-cream-50 border border-cream-200/20 hover:border-gold-400/50 font-medium text-base transition-all flex items-center justify-center gap-2">
+                    <span>Explore Menu & Prices</span>
+                </a>
+            </div>
+
+            <div class="mt-16 pt-8 border-t border-cream-200/10 grid grid-cols-1 sm:grid-cols-3 gap-6 text-sm text-cream-200/75">
+                <div class="flex items-center justify-center gap-2">
+                    <i data-lucide="map-pin" class="w-4 h-4 text-gold-400"></i>
+                    <span>Sector 18, Noida • Delhi NCR</span>
+                </div>
+                <div class="flex items-center justify-center gap-2">
+                    <i data-lucide="clock" class="w-4 h-4 text-gold-400"></i>
+                    <span>Tue – Sun: 12:30 PM – 11:30 PM</span>
+                </div>
+                <div class="flex items-center justify-center gap-2">
+                    <i data-lucide="utensils-crossed" class="w-4 h-4 text-gold-400"></i>
+                    <span>Dine-In, Reservations & Curbside Pickup</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         2. ABOUT & CULINARY PHILOSOPHY
+    =========================================== -->
+    <section id="about" class="py-24 bg-charcoal-950 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+                <div class="lg:col-span-6 relative">
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="space-y-4">
+                            <img src="https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?auto=format&fit=crop&w=800&q=80" 
+                                 onerror="this.src='https://placehold.co/600x750/1E1C19/E2B857?text=Chef+Plating'"
+                                 alt="Executive chef plating dish" 
+                                 class="w-full h-72 sm:h-80 object-cover rounded-2xl border border-cream-200/10">
+                            <div class="p-6 rounded-2xl bg-charcoal-900 border border-cream-200/10">
+                                <p class="font-serif text-3xl text-gold-400 font-semibold">100%</p>
+                                <p class="text-xs uppercase tracking-widest text-cream-200/70 mt-1">Transparent Pricing & Fresh Prep</p>
+                            </div>
+                        </div>
+                        <div class="pt-8 space-y-4">
+                            <div class="p-6 rounded-2xl bg-charcoal-900 border border-cream-200/10">
+                                <p class="font-serif text-3xl text-gold-400 font-semibold">30 Min</p>
+                                <p class="text-xs uppercase tracking-widest text-cream-200/70 mt-1">Average Takeaway Prep Window</p>
+                            </div>
+                            <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=800&q=80" 
+                                 onerror="this.src='https://placehold.co/600x750/1E1C19/E2B857?text=Warm+Ambiance'"
+                                 alt="Warm stone dining interior" 
+                                 class="w-full h-72 sm:h-80 object-cover rounded-2xl border border-cream-200/10">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-6 space-y-6">
+                    <span class="text-xs uppercase tracking-[0.25em] text-gold-400 font-semibold">Our Philosophy</span>
+                    <h2 class="font-serif text-4xl sm:text-5xl font-semibold text-cream-50 leading-tight">
+                        Elemental Ingredients, Elevated by Smoke & Saffron
+                    </h2>
+                    <p class="text-cream-200/80 leading-relaxed text-base sm:text-lg font-light">
+                        <strong class="text-cream-50 font-medium">Saffron & Stone</strong> bridges the primal warmth of live-fire cooking with delicate, aromatic botanicals sourced from regional farms.
+                    </p>
+                    <p class="text-cream-200/70 leading-relaxed text-base font-light">
+                        Every evening, white oak and fruitwood embers perfume our open kitchen, transforming slow-braised meats, coastal seafood, and heirloom roots into dishes that honor seasonality—presented with clear dietary labels and straightforward ordering.
+                    </p>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-4 border-t border-cream-200/10">
+                        <div class="flex items-start gap-3">
+                            <div class="p-2.5 rounded-xl bg-charcoal-900 border border-gold-500/30 text-gold-400 shrink-0">
+                                <i data-lucide="sprout" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-serif text-xl text-cream-50 font-semibold">Seasonal & Honest</h3>
+                                <p class="text-sm text-cream-200/60 mt-1">Clear ingredient notes, allergen tags, and upfront menu prices.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="p-2.5 rounded-xl bg-charcoal-900 border border-gold-500/30 text-gold-400 shrink-0">
+                                <i data-lucide="clock-check" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-serif text-xl text-cream-50 font-semibold">Effortless Hospitality</h3>
+                                <p class="text-sm text-cream-200/60 mt-1">Instant table slot booking and direct curbside pickup without clutter.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         3. INTERACTIVE MENU & TAKEOUT ORDERING
+    =========================================== -->
+    <section id="menu" class="py-24 bg-charcoal-900 border-y border-cream-200/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-xs uppercase tracking-[0.25em] text-gold-400 font-semibold">Seasonal Collection</span>
+                <h2 class="font-serif text-4xl sm:text-5xl font-semibold text-cream-50 mt-2 mb-4">Dine-In & Takeout Menu</h2>
+                <p class="text-cream-200/70 text-base font-light">
+                    Filter by course or dietary preference. Add selections to your takeout bag for quick pickup.
+                </p>
+            </div>
+
+            <div class="flex flex-col md:flex-row items-center justify-between gap-4 mb-10 pb-6 border-b border-cream-200/10">
+                <div id="menu-filters" class="flex flex-wrap items-center justify-center gap-2">
+                    <button onclick="filterMenu('all')" data-category="all" class="filter-btn active px-5 py-2.5 rounded-full text-sm font-medium transition-all bg-gold-500 text-charcoal-950">All Courses</button>
+                    <button onclick="filterMenu('starters')" data-category="
